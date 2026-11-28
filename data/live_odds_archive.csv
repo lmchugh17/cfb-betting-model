@@ -177633,3 +177633,211 @@ ecfec2fe1db57f88e603f9947add1e26,2026-11-21T20:03:04Z,2026-11-22T03:15:00Z,Arizo
 6e36f5c3c55edcb31749b0de4a146d14,2026-11-21T20:03:04Z,2026-11-22T03:30:00Z,Oregon State Beavers,Utah State Aggies,204,328.0,mybookieag,spreads,Utah State Aggies,-110.0,7.0
 6e36f5c3c55edcb31749b0de4a146d14,2026-11-21T20:03:04Z,2026-11-22T03:30:00Z,Oregon State Beavers,Utah State Aggies,204,328.0,mybookieag,totals,Over,-110.0,51.0
 6e36f5c3c55edcb31749b0de4a146d14,2026-11-21T20:03:04Z,2026-11-22T03:30:00Z,Oregon State Beavers,Utah State Aggies,204,328.0,mybookieag,totals,Under,-110.0,51.0
+4814277a6e26955eb1df064fed7a3bcb,2026-11-19T21:23:42Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,h2h,Eastern Michigan Eagles,-215.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-19T21:23:42Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,h2h,Kent State Golden Flashes,176.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-19T21:23:42Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,spreads,Eastern Michigan Eagles,-110.0,-5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-19T21:23:42Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,spreads,Kent State Golden Flashes,-110.0,5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-19T21:23:42Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,totals,Over,-110.0,45.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-19T21:23:42Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,totals,Under,-110.0,45.5
+a82769fe54a0f8c714667b8720b67449,2026-11-19T21:23:42Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,h2h,Miami (OH) RedHawks,250.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-19T21:23:42Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,h2h,Western Michigan Broncos,-310.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-19T21:23:42Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,spreads,Miami (OH) RedHawks,-110.0,7.5
+a82769fe54a0f8c714667b8720b67449,2026-11-19T21:23:42Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,spreads,Western Michigan Broncos,-110.0,-7.5
+a82769fe54a0f8c714667b8720b67449,2026-11-19T21:23:42Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,totals,Over,-110.0,47.5
+a82769fe54a0f8c714667b8720b67449,2026-11-19T21:23:42Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,totals,Under,-110.0,47.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-20T21:01:42Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,h2h,Eastern Michigan Eagles,-215.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-20T21:01:42Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,h2h,Kent State Golden Flashes,176.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-20T21:01:42Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,spreads,Eastern Michigan Eagles,-110.0,-5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-20T21:01:42Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,spreads,Kent State Golden Flashes,-110.0,5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-20T21:01:42Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,totals,Over,-110.0,45.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-20T21:01:42Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,totals,Under,-110.0,45.5
+a82769fe54a0f8c714667b8720b67449,2026-11-20T21:01:42Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,h2h,Miami (OH) RedHawks,250.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-20T21:01:42Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,h2h,Western Michigan Broncos,-310.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-20T21:01:42Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,spreads,Miami (OH) RedHawks,-110.0,7.5
+a82769fe54a0f8c714667b8720b67449,2026-11-20T21:01:42Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,spreads,Western Michigan Broncos,-110.0,-7.5
+a82769fe54a0f8c714667b8720b67449,2026-11-20T21:01:42Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,totals,Over,-110.0,47.5
+a82769fe54a0f8c714667b8720b67449,2026-11-20T21:01:42Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,totals,Under,-110.0,47.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-21T20:03:04Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,h2h,Eastern Michigan Eagles,-200.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-21T20:03:04Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,h2h,Kent State Golden Flashes,164.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-21T20:03:04Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,spreads,Eastern Michigan Eagles,-110.0,-5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-21T20:03:04Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,spreads,Kent State Golden Flashes,-110.0,5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-21T20:03:04Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,totals,Over,-110.0,45.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-21T20:03:04Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,totals,Under,-110.0,45.5
+a82769fe54a0f8c714667b8720b67449,2026-11-21T20:03:04Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,h2h,Miami (OH) RedHawks,240.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-21T20:03:04Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,h2h,Western Michigan Broncos,-295.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-21T20:03:04Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,spreads,Miami (OH) RedHawks,-110.0,7.5
+a82769fe54a0f8c714667b8720b67449,2026-11-21T20:03:04Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,spreads,Western Michigan Broncos,-110.0,-7.5
+a82769fe54a0f8c714667b8720b67449,2026-11-21T20:03:04Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,totals,Over,-110.0,47.5
+a82769fe54a0f8c714667b8720b67449,2026-11-21T20:03:04Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,totals,Under,-110.0,47.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,h2h,Eastern Michigan Eagles,-200.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,h2h,Kent State Golden Flashes,164.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,spreads,Eastern Michigan Eagles,-114.0,-5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,spreads,Kent State Golden Flashes,-106.0,5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,totals,Over,-110.0,45.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,totals,Under,-110.0,45.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,draftkings,h2h,Eastern Michigan Eagles,-218.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,draftkings,h2h,Kent State Golden Flashes,180.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,draftkings,spreads,Eastern Michigan Eagles,-115.0,-5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,draftkings,spreads,Kent State Golden Flashes,-105.0,5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,draftkings,totals,Over,-110.0,45.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,draftkings,totals,Under,-110.0,45.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betrivers,h2h,Eastern Michigan Eagles,-245.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betrivers,h2h,Kent State Golden Flashes,190.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betrivers,spreads,Eastern Michigan Eagles,-117.0,-5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betrivers,spreads,Kent State Golden Flashes,-107.0,5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betrivers,totals,Over,-109.0,46.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betrivers,totals,Under,-114.0,46.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,lowvig,spreads,Eastern Michigan Eagles,-111.0,-5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,lowvig,spreads,Kent State Golden Flashes,-101.0,5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,lowvig,totals,Over,-108.0,45.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,lowvig,totals,Under,-108.0,45.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betonlineag,spreads,Eastern Michigan Eagles,-115.0,-5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betonlineag,spreads,Kent State Golden Flashes,-105.0,5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betonlineag,totals,Over,-110.0,45.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betonlineag,totals,Under,-110.0,45.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betmgm,h2h,Eastern Michigan Eagles,-210.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betmgm,h2h,Kent State Golden Flashes,175.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betmgm,spreads,Eastern Michigan Eagles,-108.0,-6.0
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betmgm,spreads,Kent State Golden Flashes,-110.0,6.0
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betmgm,totals,Over,-108.0,45.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betmgm,totals,Under,-110.0,45.5
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,h2h,Miami (OH) RedHawks,215.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,h2h,Western Michigan Broncos,-265.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,spreads,Miami (OH) RedHawks,-120.0,7.5
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,spreads,Western Michigan Broncos,100.0,-7.5
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,totals,Over,-114.0,46.5
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,totals,Under,-106.0,46.5
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,draftkings,h2h,Miami (OH) RedHawks,225.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,draftkings,h2h,Western Michigan Broncos,-278.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,draftkings,spreads,Miami (OH) RedHawks,-108.0,7.0
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,draftkings,spreads,Western Michigan Broncos,-112.0,-7.0
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,draftkings,totals,Over,-110.0,46.5
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,draftkings,totals,Under,-110.0,46.5
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betrivers,h2h,Miami (OH) RedHawks,250.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betrivers,h2h,Western Michigan Broncos,-335.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betrivers,spreads,Miami (OH) RedHawks,-113.0,7.5
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betrivers,spreads,Western Michigan Broncos,-110.0,-7.5
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betrivers,totals,Over,-103.0,47.5
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betrivers,totals,Under,-121.0,47.5
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betonlineag,spreads,Miami (OH) RedHawks,-120.0,7.5
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betonlineag,spreads,Western Michigan Broncos,100.0,-7.5
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betonlineag,totals,Over,-110.0,45.5
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betonlineag,totals,Under,-110.0,45.5
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,lowvig,spreads,Miami (OH) RedHawks,-116.0,7.5
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,lowvig,spreads,Western Michigan Broncos,104.0,-7.5
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,lowvig,totals,Over,-108.0,45.5
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,lowvig,totals,Under,-108.0,45.5
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betmgm,h2h,Miami (OH) RedHawks,220.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betmgm,h2h,Western Michigan Broncos,-275.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betmgm,spreads,Miami (OH) RedHawks,-105.0,7.0
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betmgm,spreads,Western Michigan Broncos,-112.0,-7.0
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betmgm,totals,Over,-110.0,46.5
+a82769fe54a0f8c714667b8720b67449,2026-11-22T20:17:40Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betmgm,totals,Under,-108.0,46.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,h2h,Eastern Michigan Eagles,-215.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,h2h,Kent State Golden Flashes,180.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,spreads,Eastern Michigan Eagles,-114.0,-5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,spreads,Kent State Golden Flashes,-106.0,5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,totals,Over,-108.0,46.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,fanduel,totals,Under,-112.0,46.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,draftkings,h2h,Eastern Michigan Eagles,-225.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,draftkings,h2h,Kent State Golden Flashes,185.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,draftkings,spreads,Eastern Michigan Eagles,-112.0,-5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,draftkings,spreads,Kent State Golden Flashes,-108.0,5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,draftkings,totals,Over,-112.0,46.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,draftkings,totals,Under,-108.0,46.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,mybookieag,h2h,Eastern Michigan Eagles,-246.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,mybookieag,h2h,Kent State Golden Flashes,195.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,mybookieag,spreads,Eastern Michigan Eagles,-110.0,-6.0
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,mybookieag,spreads,Kent State Golden Flashes,-110.0,6.0
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,mybookieag,totals,Over,-110.0,46.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,mybookieag,totals,Under,-110.0,46.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betrivers,h2h,Eastern Michigan Eagles,-245.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betrivers,h2h,Kent State Golden Flashes,190.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betrivers,spreads,Eastern Michigan Eagles,-115.0,-5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betrivers,spreads,Kent State Golden Flashes,-108.0,5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betrivers,totals,Over,-109.0,46.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betrivers,totals,Under,-114.0,46.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,lowvig,h2h,Eastern Michigan Eagles,-215.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,lowvig,h2h,Kent State Golden Flashes,183.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,lowvig,spreads,Eastern Michigan Eagles,-111.0,-5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,lowvig,spreads,Kent State Golden Flashes,-101.0,5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,lowvig,totals,Over,-108.0,46.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,lowvig,totals,Under,-108.0,46.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betonlineag,h2h,Eastern Michigan Eagles,-215.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betonlineag,h2h,Kent State Golden Flashes,183.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betonlineag,spreads,Eastern Michigan Eagles,-115.0,-5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betonlineag,spreads,Kent State Golden Flashes,-105.0,5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betonlineag,totals,Over,-110.0,46.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betonlineag,totals,Under,-110.0,46.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betmgm,h2h,Eastern Michigan Eagles,-220.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betmgm,h2h,Kent State Golden Flashes,180.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betmgm,spreads,Eastern Michigan Eagles,-110.0,-5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betmgm,spreads,Kent State Golden Flashes,-108.0,5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betmgm,totals,Over,-108.0,46.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betmgm,totals,Under,-110.0,46.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betus,h2h,Eastern Michigan Eagles,-220.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betus,h2h,Kent State Golden Flashes,185.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betus,spreads,Eastern Michigan Eagles,-110.0,-6.0
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betus,spreads,Kent State Golden Flashes,-110.0,6.0
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betus,totals,Over,-110.0,46.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,betus,totals,Under,-110.0,46.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,bovada,h2h,Eastern Michigan Eagles,-220.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,bovada,h2h,Kent State Golden Flashes,180.0,
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,bovada,spreads,Eastern Michigan Eagles,-112.0,-5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,bovada,spreads,Kent State Golden Flashes,-108.0,5.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,bovada,totals,Over,-108.0,46.5
+4814277a6e26955eb1df064fed7a3bcb,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Eastern Michigan Eagles,Kent State Golden Flashes,2199,2309,bovada,totals,Under,-112.0,46.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,h2h,Miami (OH) RedHawks,202.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,h2h,Western Michigan Broncos,-245.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,spreads,Miami (OH) RedHawks,-106.0,6.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,spreads,Western Michigan Broncos,-114.0,-6.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,totals,Over,-112.0,45.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,fanduel,totals,Under,-108.0,45.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,draftkings,h2h,Miami (OH) RedHawks,220.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,draftkings,h2h,Western Michigan Broncos,-270.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,draftkings,spreads,Miami (OH) RedHawks,-105.0,6.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,draftkings,spreads,Western Michigan Broncos,-115.0,-6.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,draftkings,totals,Over,-112.0,45.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,draftkings,totals,Under,-108.0,45.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,mybookieag,h2h,Miami (OH) RedHawks,210.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,mybookieag,h2h,Western Michigan Broncos,-270.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,mybookieag,spreads,Miami (OH) RedHawks,-110.0,6.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,mybookieag,spreads,Western Michigan Broncos,-110.0,-6.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,mybookieag,totals,Over,-110.0,46.0
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,mybookieag,totals,Under,-110.0,46.0
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betrivers,h2h,Miami (OH) RedHawks,220.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betrivers,h2h,Western Michigan Broncos,-286.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betrivers,spreads,Miami (OH) RedHawks,-107.0,6.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betrivers,spreads,Western Michigan Broncos,-117.0,-6.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betrivers,totals,Over,-115.0,45.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betrivers,totals,Under,-107.0,45.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betonlineag,h2h,Miami (OH) RedHawks,222.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betonlineag,h2h,Western Michigan Broncos,-270.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betonlineag,spreads,Miami (OH) RedHawks,-105.0,6.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betonlineag,spreads,Western Michigan Broncos,-115.0,-6.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betonlineag,totals,Over,-110.0,45.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betonlineag,totals,Under,-110.0,45.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,lowvig,h2h,Miami (OH) RedHawks,222.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,lowvig,h2h,Western Michigan Broncos,-270.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,lowvig,spreads,Miami (OH) RedHawks,-101.0,6.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,lowvig,spreads,Western Michigan Broncos,-111.0,-6.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,lowvig,totals,Over,-108.0,45.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,lowvig,totals,Under,-108.0,45.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betmgm,h2h,Miami (OH) RedHawks,210.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betmgm,h2h,Western Michigan Broncos,-250.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betmgm,spreads,Miami (OH) RedHawks,-105.0,6.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betmgm,spreads,Western Michigan Broncos,-112.0,-6.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betmgm,totals,Over,-110.0,45.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betmgm,totals,Under,-108.0,45.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betus,h2h,Miami (OH) RedHawks,225.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betus,h2h,Western Michigan Broncos,-270.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betus,spreads,Miami (OH) RedHawks,-110.0,6.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betus,spreads,Western Michigan Broncos,-110.0,-6.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betus,totals,Over,-110.0,45.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,betus,totals,Under,-110.0,45.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,bovada,h2h,Miami (OH) RedHawks,220.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,bovada,h2h,Western Michigan Broncos,-270.0,
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,bovada,spreads,Miami (OH) RedHawks,-103.0,6.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,bovada,spreads,Western Michigan Broncos,-117.0,-6.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,bovada,totals,Over,-112.0,45.5
+a82769fe54a0f8c714667b8720b67449,2026-11-24T00:44:21Z,2026-11-25T00:00:00Z,Western Michigan Broncos,Miami (OH) RedHawks,2711,193,bovada,totals,Under,-108.0,45.5
