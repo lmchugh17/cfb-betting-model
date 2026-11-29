@@ -184,8 +184,105 @@
   </div>
 
   <div id="tab-upcoming" class="tab-panel">
-    
-    <div id="upcoming-list"><p class="empty">No upcoming games with picks right now.</p></div>
+    <div class="filter-row">
+      <label>Team <select id="team-filter"><option value="">All Teams</option><option value="Boise State">Boise State</option><option value="Buffalo">Buffalo</option><option value="Georgia">Georgia</option><option value="Georgia Southern">Georgia Southern</option><option value="Jacksonville State">Jacksonville State</option><option value="Liberty">Liberty</option><option value="Louisiana Tech">Louisiana Tech</option><option value="Miami">Miami</option><option value="San Diego State">San Diego State</option><option value="Texas">Texas</option><option value="Texas Tech">Texas Tech</option><option value="Toledo">Toledo</option><option value="Utah">Utah</option><option value="Wake Forest">Wake Forest</option></select></label>
+      <label>Conference <select id="conf-filter"><option value="">All Conferences</option><option value="ACC">ACC</option><option value="Big 12">Big 12</option><option value="Conference USA">Conference USA</option><option value="Mid-American">Mid-American</option><option value="Pac-12">Pac-12</option><option value="SEC">SEC</option><option value="Sun Belt">Sun Belt</option></select></label>
+      <label class="checkbox-label"><input type="checkbox" id="top25-filter"> Top 25 Only</label>
+      <span id="filter-count" class="filter-count"></span>
+    </div>
+    <p id="filter-empty" class="empty" style="display:none">No games match this filter.</p>
+    <div id="upcoming-list"><details class="week-group" open><summary><span class="week-title">2026 Week 14</span><span class="week-record">7 games</span></summary><div class="week-cards">
+    <div class="card" data-teams="Liberty|Jacksonville State" data-confs="Conference USA|Conference USA" data-ranked="1">
+      <div class="matchup">Jacksonville State @ No. 22 Liberty</div>
+      <div class="kickoff">Fri Dec 4, 7:00 PM EST</div>
+      <div class="prediction-line">Model: Liberty by +13.7 (82% win prob) &middot; Market: Liberty by 13.5</div>
+      <div class="pick-line">Moneyline pick: <strong>Liberty</strong> (82% win prob) <span class="tier tier-high">HIGH Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>Liberty -13.5 <span class="odds">(-112)</span></strong> <span class="tier tier-nobet-breakeven">NO BET</span></div>
+      
+      <div class="wager-line">No bet &middot; cover probability 47% doesn&rsquo;t clear the 52.8% break-even at this price</div>
+      <div class="tldr">Liberty is favored by both the model and the market with almost no gap between them (+0.2 points), and the 47% cover probability keeps this off the betting card.</div>
+      <ul class="bullets"><li>Pre-game ELO gives Liberty a 70% win probability.</li><li>Liberty has the better recent scoring margin over the last four games, 18.8 to Jacksonville State's 10.5.</li><li>Liberty rates out 13.4 points better on opponent-adjusted margin, +7.1 to Jacksonville State's -6.3.</li><li>Liberty is converting third downs at a much higher rate over its last four games, 59% to 34%.</li><li>Jacksonville State has covered the spread in 60% of its last five games.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">82%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">77%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">79%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">82%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">78%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="Georgia Southern|Louisiana Tech" data-confs="Sun Belt|Sun Belt" data-ranked="0">
+      <div class="matchup">Louisiana Tech @ Georgia Southern</div>
+      <div class="kickoff">Fri Dec 4, 7:00 PM EST</div>
+      <div class="prediction-line">Model: Georgia Southern by +10.4 (82% win prob) &middot; Market: Georgia Southern by 3.2</div>
+      <div class="pick-line">Moneyline pick: <strong>Georgia Southern</strong> (82% win prob) <span class="tier tier-high">HIGH Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>Georgia Southern -3.2 <span class="odds">(-105)</span></strong> <span class="tier tier-high">HIGH Confidence</span></div>
+      
+      <div class="wager-line">Recommended wager: <strong>$15.74</strong> (1.8% of $877.84 paper bankroll, 25% Kelly capped at 2%) &middot; cover probability 55%</div>
+      <div class="tldr">Georgia Southern is the clearest spread play of the week, with a 7.2-point edge over the market line and a high-confidence tier backing a 1.8% bankroll stake.</div>
+      <ul class="bullets"><li>Pre-game ELO gives Georgia Southern a 68% win probability.</li><li>Georgia Southern has the much larger recent scoring margin over the last four games, 32.2 to Louisiana Tech's 15.8.</li><li>Georgia Southern rates out 3.0 points better on opponent-adjusted margin, +7.2 to +4.2.</li><li>Over their last two meetings, Georgia Southern has outscored Louisiana Tech by an average of 36.5 points.</li><li>Louisiana Tech has covered the spread in 80% of its last five games, a trend running counter to this pick.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">85%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">75%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">79%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">80%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">74%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="Utah|Texas Tech" data-confs="Big 12|Big 12" data-ranked="1">
+      <div class="matchup">No. 8 Texas Tech @ No. 2 Utah</div>
+      <div class="kickoff">Fri Dec 4, 8:00 PM EST</div>
+      <div class="prediction-line">Model: Utah by +6.7 (74% win prob) &middot; Market: Utah by 2.5</div>
+      <div class="pick-line">Moneyline pick: <strong>Utah</strong> (74% win prob) <span class="tier tier-medium">MEDIUM Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>Utah -2.5 <span class="odds">(-112)</span></strong> <span class="tier tier-nobet-breakeven">NO BET</span></div>
+      
+      <div class="wager-line">No bet &middot; cover probability 52% doesn&rsquo;t clear the 52.8% break-even at this price</div>
+      <div class="tldr">Utah's edge over Texas Tech is moderate (+4.2 points vs. the market line), but the 52% cover probability falls just short of the 52.8% break-even, making this a pass.</div>
+      <ul class="bullets"><li>Pre-game ELO gives Utah a 56% win probability.</li><li>Texas Tech actually has the better recent scoring margin over the last four games, 15.2 to Utah's 13.5.</li><li>Utah holds the larger opponent-adjusted margin, +27.8 to Texas Tech's +22.2.</li><li>Utah carries a 42-point ELO advantage, 1831 to 1789.</li><li>Texas Tech has covered the spread in 80% of its last five games, a trend running against this side.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">77%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">64%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">68%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">73%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">64%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="Boise State|San Diego State" data-confs="Pac-12|Pac-12" data-ranked="1">
+      <div class="matchup">San Diego State @ No. 23 Boise State</div>
+      <div class="kickoff">Fri Dec 4, 8:00 PM EST</div>
+      <div class="prediction-line">Model: Boise State by +19.2 (86% win prob) &middot; Market: Boise State by 16.5</div>
+      <div class="pick-line">Moneyline pick: <strong>Boise State</strong> (86% win prob) <span class="tier tier-high">HIGH Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>Boise State -16.5 <span class="odds">(-110)</span></strong> <span class="tier tier-nobet-breakeven">NO BET</span></div>
+      
+      <div class="wager-line">No bet &middot; cover probability 50% doesn&rsquo;t clear the 52.4% break-even at this price</div>
+      <div class="tldr">Boise State is a heavy favorite on both the model and the market, but the edge over the spread is small (+2.7 points) and the cover probability sits right at a coin flip, so this is a pass.</div>
+      <ul class="bullets"><li>Pre-game ELO gives Boise State an 83% win probability.</li><li>Boise State rates out 18.5 points better on opponent-adjusted margin, +12.3 to San Diego State's -6.3.</li><li>Boise State carries a 215-point ELO advantage, 1714 to 1499.</li><li>San Diego State has actually faced tougher recent competition, a +1.8 average opponent rating to Boise State's -6.5.</li><li>Boise State has the edge in recent scoring margin, 12.5 to 4.8 over the last four games.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">90%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">87%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">83%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">82%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">84%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="Miami|Wake Forest" data-confs="ACC|ACC" data-ranked="1">
+      <div class="matchup">No. 7 Wake Forest @ No. 4 Miami</div>
+      <div class="kickoff">Sat Dec 5, 12:00 PM EST</div>
+      <div class="prediction-line">Model: Miami by +3.6 (66% win prob) &middot; Market: Miami by 3.0</div>
+      <div class="pick-line">Moneyline pick: <strong>Miami</strong> (66% win prob) <span class="tier tier-medium">MEDIUM Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>Miami -3.0 <span class="odds">(-114)</span></strong> <span class="tier tier-nobet-breakeven">NO BET</span></div>
+      
+      <div class="wager-line">No bet &middot; cover probability 48% doesn&rsquo;t clear the 53.3% break-even at this price</div>
+      <div class="tldr">Miami's edge over Wake Forest is thin (+0.6 points vs. the market line) and the cover probability of 48% sits below break-even, so this is a pass despite Miami being the pick on paper.</div>
+      <ul class="bullets"><li>Pre-game ELO gives Miami only a 52% win probability, barely above a coin flip.</li><li>Wake Forest has the better recent scoring margin over the last four games, 41.0 points per game to Miami's 11.5.</li><li>Wake Forest also leads in recent yards per play over that stretch, 8.4 to 6.3.</li><li>Miami's case rests mainly on schedule strength, with a +10.2 average opponent rating to Wake Forest's -7.5.</li><li>Miami's ELO advantage is only 17 points, 1824 to 1807.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">55%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">58%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">72%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">76%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">57%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="Buffalo|Toledo" data-confs="Mid-American|Mid-American" data-ranked="0">
+      <div class="matchup">Toledo @ Buffalo</div>
+      <div class="kickoff">Sat Dec 5, 12:00 PM EST</div>
+      <div class="prediction-line">Model: Buffalo by -2.5 (48% win prob) &middot; Market: Toledo by 7.5</div>
+      <div class="pick-line">Moneyline pick: <strong>Toledo</strong> (52% win prob) <span class="tier tier-low">LOW Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>Buffalo +7.5 <span class="odds">(-115)</span></strong> <span class="tier tier-nobet-breakeven">NO BET</span></div>
+      
+      <div class="wager-line">No bet &middot; cover probability 52% doesn&rsquo;t clear the 53.5% break-even at this price</div>
+      <div class="tldr">The model likes Buffalo to beat Toledo's 7.5-point spread by a healthy margin (+5.0 points), though the 52% cover probability still lands just under the -115 break-even, keeping this a pass.</div>
+      <ul class="bullets"><li>Pre-game ELO actually favors Toledo, giving Buffalo just a 37% win probability.</li><li>Buffalo has the edge in both recent scoring margin (12.8 to 12.2) and yards per play (5.8 to 5.5) over the last four games.</li><li>Buffalo has covered the spread in 100% of its last five games.</li><li>Toledo's third-down conversion rate over its last four games, 41%, matches Buffalo's exactly.</li><li>Buffalo's recent form, not its ELO rating, is the basis for taking the points against the 7.5-point line.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">44%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">50%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">44%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">47%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">50%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="Georgia|Texas" data-confs="SEC|SEC" data-ranked="1">
+      <div class="matchup">No. 5 Texas @ No. 1 Georgia</div>
+      <div class="kickoff">Sat Dec 5, 4:00 PM EST</div>
+      <div class="prediction-line">Model: Georgia by +10.3 (82% win prob) &middot; Market: Georgia by 9.2</div>
+      <div class="pick-line">Moneyline pick: <strong>Georgia</strong> (82% win prob) <span class="tier tier-high">HIGH Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>Georgia -9.2 <span class="odds">(-112)</span></strong> <span class="tier tier-nobet-breakeven">NO BET</span></div>
+      
+      <div class="wager-line">No bet &middot; cover probability 48% doesn&rsquo;t clear the 52.8% break-even at this price</div>
+      <div class="tldr">Georgia is favored over Texas by both the model and the market, but the edge is minimal (+1.0 point) and the 48% cover probability is below break-even, keeping this off the betting card.</div>
+      <ul class="bullets"><li>Georgia has the much larger recent scoring margin over the last four games, 38.2 to Texas's 16.8.</li><li>Pre-game ELO gives Georgia a 63% win probability.</li><li>Texas has faced tougher recent competition, a +20.7 average opponent rating to Georgia's +15.3.</li><li>Both teams have covered the spread in 100% of their last five games, leaving no separation there.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">85%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">76%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">77%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">73%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">79%</span></div></details>
+      
+    </div></div></details></div>
   </div>
 
   <div id="tab-history" class="tab-panel" hidden>
@@ -11835,7 +11932,7 @@
     win probability against any opponent -- that conversion, not the raw rating number, is what actually
     drives the model. Home teams get a flat +65 rating bonus before that calculation, an unvalidated
     placeholder rather than a measured home-field value, same caveat as the confidence tiers above.</p>
-    <p>Generated 2026-11-29 08:40 UTC.</p>
+    <p>Generated 2026-11-29 22:08 UTC.</p>
   </footer>
 </div>
 <script>
