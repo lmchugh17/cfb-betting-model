@@ -16,6 +16,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from src.bet_sizing import (BANKROLL_RESTART_UTC, BLOWOUT_NO_BET_REASON, MAX_BET_FRACTION, break_even,
                              is_blowout_underdog_pick, size_bet)
 from src.db import get_connection, init_db
+from src.game_type import (GAME_TYPE_LABELS, GAME_TYPE_ORDER, classify, notes_from_raw, period_key,
+                           period_label)
 
 EASTERN = ZoneInfo("America/New_York")  # handles EDT/EST correctly across the DST transition
 
@@ -150,7 +152,7 @@ def fetch_upcoming(conn) -> list[dict]:
             "spread_price", "spread_price_source", "spread_price_book_count",
             "min_current_season_games", "low_sample_team", "low_sample_team_games",
             "home_conference", "away_conference"]
-    return [dict(zip(cols, r)) for r in rows]
+    return _with_game_types(conn, [dict(zip(cols, r)) for r in rows])
 
 
 def fetch_results(conn) -> list[dict]:
@@ -171,7 +173,31 @@ def fetch_results(conn) -> list[dict]:
             "moneyline_pick", "moneyline_win_prob", "moneyline_confidence_tier", "moneyline_pick_won",
             "spread_price", "spread_price_source", "spread_price_book_count", "min_current_season_games",
             "low_sample_team", "low_sample_team_games"]
-    return [dict(zip(cols, r)) for r in rows]
+    return _with_game_types(conn, [dict(zip(cols, r)) for r in rows])
+
+
+def fetch_game_types(conn) -> dict:
+    """{game_id: game_type} for every predicted game, from CFBD's own `notes` (see
+    src/game_type.py). Label only -- nothing here changes a pick."""
+    rows = conn.execute("""
+        SELECT g.id, g.season_type, g.raw_json, g.home_team, g.away_team
+        FROM games g WHERE g.id IN (SELECT game_id FROM predictions)
+    """).fetchall()
+    return {gid: classify(st, notes_from_raw(raw), home, away) for gid, st, raw, home, away in rows}
+
+
+def _with_game_types(conn, rows: list[dict]) -> list[dict]:
+    types = fetch_game_types(conn)
+    for r in rows:
+        r["game_type"] = types.get(r["game_id"], "regular")
+    return rows
+
+
+def period_for(row: dict, cutoffs: dict) -> tuple:
+    """Site grouping key for one game: its display week, or its own group for conference
+    championships, Army-Navy, bowls and the playoff (see src.game_type.period_key)."""
+    dw = display_week_for(row["year"], row["week"], row["start_date"], cutoffs)
+    return period_key(row["year"], dw, row.get("game_type", "regular"))
 
 
 def fetch_ap_rankings(conn) -> dict:
@@ -233,7 +259,7 @@ def compute_week0_cutoffs(conn) -> dict:
     contain the small week-0 slate so far, with no visible gap yet. Pull all week=1 dates
     from `predictions` (upcoming + completed) instead, purely to find the split point."""
     week1_dates_by_year = defaultdict(list)
-    for year, week, d in conn.execute("SELECT year, week, DATE(start_date) FROM predictions WHERE week = 1"):
+    for year, week, d in conn.execute("SELECT year, week, DATE(start_date) FROM predictions WHERE week = 1 AND season_type = 'regular'"):
         week1_dates_by_year[year].append(d)
     return {year: _week_zero_cutoff(dates) for year, dates in week1_dates_by_year.items()}
 
@@ -253,7 +279,7 @@ def fetch_weekly_performance(conn, cutoffs: dict) -> list[dict]:
     only a single cumulative number. display_week splits CFBD's week=1 into a true week 0
     (see _week_zero_cutoff) when that week actually bundles two slates."""
     rows = conn.execute("""
-        SELECT pr.year, pr.week, DATE(pr.start_date), pr.home_team, pr.away_team, pr.market_spread,
+        SELECT pr.game_id, pr.year, pr.week, DATE(pr.start_date), pr.home_team, pr.away_team, pr.market_spread,
                pr.actual_winner, pr.moneyline_pick_won, pr.pick_covered, pr.pick_team, pr.actual_margin,
                ABS(pr.predicted_margin - pr.actual_margin) AS margin_error,
                pr.win_prob_home, pr.home_points, pr.away_points, po.home_prob
@@ -265,10 +291,11 @@ def fetch_weekly_performance(conn, cutoffs: dict) -> list[dict]:
                                     "ats_losses": 0, "ats_pushes": 0, "fav_wins": 0, "fav_decided": 0,
                                     "margin_errors": [], "market_margin_errors": [],
                                     "model_briers": [], "poly_briers": []})
-    for (year, week, d, home, away, spread, winner, ml_won, covered, pick_team, actual_margin,
+    game_types = fetch_game_types(conn)
+    for (game_id, year, week, d, home, away, spread, winner, ml_won, covered, pick_team, actual_margin,
          margin_err, win_prob_home, home_points, away_points, poly_home_prob) in rows:
         display_week = display_week_for(year, week, d, cutoffs)
-        b = buckets[(year, display_week)]
+        b = buckets[period_key(year, display_week, game_types.get(game_id, "regular"))]
         b["n"] += 1
         if ml_won is not None:
             b["ml_decided"] += 1
@@ -307,19 +334,20 @@ def fetch_weekly_performance(conn, cutoffs: dict) -> list[dict]:
             b["poly_briers"].append((poly_home_prob - actual_home_win) ** 2)
 
     result = []
-    for (year, week), b in buckets.items():
+    for key, b in buckets.items():
+        year, week = key[0], key[2]
         avg_err = sum(b["margin_errors"]) / len(b["margin_errors"]) if b["margin_errors"] else None
         market_avg_err = (sum(b["market_margin_errors"]) / len(b["market_margin_errors"])
                            if b["market_margin_errors"] else None)
         model_brier = sum(b["model_briers"]) / len(b["model_briers"]) if b["model_briers"] else None
         poly_brier = sum(b["poly_briers"]) / len(b["poly_briers"]) if b["poly_briers"] else None
-        result.append({"year": year, "week": week, "n": b["n"], "ml_wins": b["ml_wins"],
+        result.append({"period": key, "label": period_label(key), "year": year, "week": week, "n": b["n"], "ml_wins": b["ml_wins"],
                         "ml_decided": b["ml_decided"], "ats_wins": b["ats_wins"], "ats_losses": b["ats_losses"],
                         "ats_pushes": b["ats_pushes"], "fav_wins": b["fav_wins"], "fav_decided": b["fav_decided"],
                         "avg_err": avg_err, "market_avg_err": market_avg_err,
                         "model_brier": model_brier, "poly_brier": poly_brier,
                         "poly_n": len(b["poly_briers"])})
-    result.sort(key=lambda r: (r["year"], r["week"]), reverse=True)
+    result.sort(key=lambda r: r["period"], reverse=True)
     return result
 
 
@@ -350,6 +378,31 @@ def fetch_conference_performance(conn) -> list[dict]:
     result = [{"conference": conf, **b} for conf, b in buckets.items()]
     result.sort(key=lambda r: (-r["n"], r["conference"]))
     return result
+
+
+def fetch_game_type_performance(conn) -> list[dict]:
+    """Moneyline and spread records per game type (regular season, conference championships,
+    Army-Navy, bowls, playoff). Each game counts once, so rows add up to the overall record.
+    Same push rule as fetch_conference_performance."""
+    rows = conn.execute("""
+        SELECT game_id, moneyline_pick_won, pick_covered, pick_team FROM prediction_results
+    """).fetchall()
+    game_types = fetch_game_types(conn)
+    buckets = defaultdict(lambda: {"n": 0, "ml_wins": 0, "ml_decided": 0,
+                                    "ats_wins": 0, "ats_losses": 0, "ats_pushes": 0})
+    for game_id, ml_won, covered, pick_team in rows:
+        b = buckets[game_types.get(game_id, "regular")]
+        b["n"] += 1
+        if ml_won is not None:
+            b["ml_decided"] += 1
+            b["ml_wins"] += ml_won
+        if covered == 1:
+            b["ats_wins"] += 1
+        elif covered == 0:
+            b["ats_losses"] += 1
+        elif pick_team is not None:
+            b["ats_pushes"] += 1
+    return [{"conference": GAME_TYPE_LABELS[t], **buckets[t]} for t in GAME_TYPE_ORDER if t in buckets]
 
 
 def compute_current_bankroll(conn) -> float:
@@ -577,7 +630,8 @@ def render_stat_tile(label: str, value: str, marker: str = "") -> str:
 
 
 def _week_label(w: dict) -> str:
-    return "Postseason" if w.get("week") is None else f"Week {w['week']}"
+    """Includes the year, e.g. "2026 Week 13" or "2026 Conference Championships"."""
+    return w["label"]
 
 
 def render_weekly_table(weekly: list[dict]) -> str:
@@ -592,7 +646,7 @@ def render_weekly_table(weekly: list[dict]) -> str:
         ml_pct = f"{w['ml_wins']}-{w['ml_decided'] - w['ml_wins']} ({w['ml_wins']/w['ml_decided']:.0%})" if w["ml_decided"] else "n/a"
         ats_pct = f"{w['ats_wins']}-{w['ats_losses']}-{w['ats_pushes']}"
         rows_html += (
-            f"<tr><td>{w['year']} {_week_label(w)}</td>"
+            f"<tr><td>{_week_label(w)}</td>"
             f"<td>{ml_pct}</td><td>{ats_pct}</td></tr>"
         )
     return f"""<div class="table-wrap"><table class="weekly-table">
@@ -601,7 +655,7 @@ def render_weekly_table(weekly: list[dict]) -> str:
     </table></div>"""
 
 
-def render_conference_table(conf_rows: list[dict]) -> str:
+def render_conference_table(conf_rows: list[dict], first_header: str = "Conference") -> str:
     """Same moneyline/spread scoreboard as render_weekly_table, one row per conference."""
     if not conf_rows:
         return '<p class="empty">No completed games tracked yet.</p>'
@@ -617,7 +671,7 @@ def render_conference_table(conf_rows: list[dict]) -> str:
         rows_html += (f"<tr><td>{c['conference']}</td><td>{c['n']}</td>"
                       f"<td>{ml}</td><td>{ats}</td></tr>")
     return f"""<div class="table-wrap"><table class="weekly-table conf-table">
-      <thead><tr><th>Conference</th><th>Games</th><th>Moneyline</th><th>Spread</th></tr></thead>
+      <thead><tr><th>{first_header}</th><th>Games</th><th>Moneyline</th><th>Spread</th></tr></thead>
       <tbody>{rows_html}</tbody>
     </table></div>"""
 
@@ -687,7 +741,7 @@ def render_weekly_win_pct_chart(weekly: list[dict]) -> str:
             '<div class="bar-col">'
             f'<div class="bar-track">{render_bar_value(pct)}<div class="bar-fill {css_class}" style="height: {pct * 100:.1f}%"></div>'
             f'{baseline_html}</div>'
-            f'<div class="bar-label">{w["year"]} {_week_label(w)}</div>'
+            f'<div class="bar-label">{_week_label(w)}</div>'
             "</div>"
         )
     return (f'<div class="bar-chart">{bars_html}</div>'
@@ -715,7 +769,7 @@ def render_ats_win_pct_chart(weekly: list[dict]) -> str:
             '<div class="bar-col">'
             f'<div class="bar-track">{render_bar_value(pct)}<div class="bar-fill {css_class}" style="height: {pct * 100:.1f}%"></div>'
             f'<div class="ref-line-marker" style="bottom: {ATS_BREAKEVEN * 100:.1f}%"></div></div>'
-            f'<div class="bar-label">{w["year"]} {_week_label(w)}</div>'
+            f'<div class="bar-label">{_week_label(w)}</div>'
             "</div>"
         )
     # The threshold's own text label is a fixed corner annotation, deliberately NOT tied to
@@ -755,7 +809,7 @@ def render_margin_accuracy_chart(weekly: list[dict]) -> str:
             f'<div class="bar-track pair-track"><div class="bar-fill pair-model-fill" style="height: {model_pct:.1f}%"></div></div>'
             f'<div class="bar-track pair-track"><div class="bar-fill pair-market-fill" style="height: {market_pct:.1f}%"></div></div>'
             "</div>"
-            f'<div class="bar-label">{w["year"]} {_week_label(w)}</div>'
+            f'<div class="bar-label">{_week_label(w)}</div>'
             "</div>"
         )
     return (f'<div class="bar-chart">{bars_html}</div>'
@@ -793,7 +847,7 @@ def render_polymarket_accuracy_chart(weekly: list[dict]) -> str:
             f'<div class="bar-track pair-track"><div class="bar-fill pair-model-fill" style="height: {model_pct:.1f}%"></div></div>'
             f'<div class="bar-track pair-track"><div class="bar-fill pair-market-fill" style="height: {poly_pct:.1f}%"></div></div>'
             "</div>"
-            f'<div class="bar-label">{w["year"]} {_week_label(w)} ({w["poly_n"]})</div>'
+            f'<div class="bar-label">{_week_label(w)} ({w["poly_n"]})</div>'
             "</div>"
         )
     return (f'<div class="bar-chart">{bars_html}</div>'
@@ -810,8 +864,7 @@ def group_games_by_week(games: list[dict], cutoffs: dict, newest_first: bool) ->
     shown anywhere else on the page always agrees with this grouping."""
     buckets = defaultdict(list)
     for r in games:
-        dw = display_week_for(r["year"], r["week"], r["start_date"], cutoffs)
-        buckets[(r["year"], dw)].append(r)
+        buckets[period_for(r, cutoffs)].append(r)
     return sorted(buckets.items(), key=lambda kv: kv[0], reverse=newest_first)
 
 
@@ -824,10 +877,10 @@ def render_history_tab(results: list[dict], cutoffs: dict, weekly: list[dict], r
     expanding the group at all."""
     if not results:
         return '<p class="empty">No completed games yet.</p>'
-    weekly_by_key = {(w["year"], w["week"]): w for w in weekly}
+    weekly_by_key = {w["period"]: w for w in weekly}
     groups_html = ""
-    for i, ((year, week), games) in enumerate(group_games_by_week(results, cutoffs, newest_first=True)):
-        w = weekly_by_key.get((year, week))
+    for i, (key, games) in enumerate(group_games_by_week(results, cutoffs, newest_first=True)):
+        w = weekly_by_key.get(key)
         record_html = ""
         if w:
             ml_pct = f"{w['ml_wins']}-{w['ml_decided'] - w['ml_wins']}" if w["ml_decided"] else "n/a"
@@ -837,7 +890,7 @@ def render_history_tab(results: list[dict], cutoffs: dict, weekly: list[dict], r
         open_attr = " open" if i == 0 else ""
         groups_html += (
             f'<details class="week-group"{open_attr}>'
-            f'<summary><span class="week-title">{year} {_week_label({"week": week})}</span>{record_html}</summary>'
+            f'<summary><span class="week-title">{period_label(key)}</span>{record_html}</summary>'
             f'<div class="week-cards">{cards_html}</div></details>'
         )
     return groups_html
@@ -853,14 +906,14 @@ def render_upcoming_tab(upcoming: list[dict], cutoffs: dict, bankroll: float | N
     if not upcoming:
         return '<p class="empty">No upcoming games with picks right now.</p>'
     groups_html = ""
-    for i, ((year, week), games) in enumerate(group_games_by_week(upcoming, cutoffs, newest_first=False)):
+    for i, (key, games) in enumerate(group_games_by_week(upcoming, cutoffs, newest_first=False)):
         n = len(games)
         record_html = f'<span class="week-record">{n} game{"s" if n != 1 else ""}</span>'
         cards_html = "".join(render_pick_card(g, bankroll=bankroll, rankings=rankings) for g in games)
         open_attr = " open" if i == 0 else ""
         groups_html += (
             f'<details class="week-group"{open_attr}>'
-            f'<summary><span class="week-title">{year} {_week_label({"week": week})}</span>{record_html}</summary>'
+            f'<summary><span class="week-title">{period_label(key)}</span>{record_html}</summary>'
             f'<div class="week-cards">{cards_html}</div></details>'
         )
     return groups_html
@@ -890,6 +943,7 @@ def render_upcoming_filters(upcoming: list[dict]) -> str:
 
 def build_html(upcoming: list[dict], results: list[dict], summary: dict, bankroll: float,
                 weekly: list[dict], cutoffs: dict, rankings: dict, conferences: list[dict],
+                game_type_rows: list[dict],
                 themes: list[dict]) -> str:
     generated_at = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     theme_options = "".join(
@@ -914,6 +968,7 @@ def build_html(upcoming: list[dict], results: list[dict], summary: dict, bankrol
     history_html = render_history_tab(results, cutoffs, weekly, rankings)
     weekly_html = render_weekly_table(weekly)
     conf_html = render_conference_table(conferences)
+    game_type_html = render_conference_table(game_type_rows, first_header="Game type")
     ml_chart_html = render_weekly_win_pct_chart(weekly)
     ats_chart_html = render_ats_win_pct_chart(weekly)
     margin_chart_html = render_margin_accuracy_chart(weekly)
@@ -1060,6 +1115,7 @@ def build_html(upcoming: list[dict], results: list[dict], summary: dict, bankrol
   <div class="seg-toggle">
     <button type="button" class="seg-btn active" data-perf="week" aria-pressed="true">By week</button>
     <button type="button" class="seg-btn" data-perf="conf" aria-pressed="false">By conference</button>
+    <button type="button" class="seg-btn" data-perf="type" aria-pressed="false">By game type</button>
   </div>
   <div id="perf-week" class="perf-panel">{weekly_html}</div>
   <div id="perf-conf" class="perf-panel" hidden>
@@ -1067,6 +1123,12 @@ def build_html(upcoming: list[dict], results: list[dict], summary: dict, bankrol
     <p class="footnote">A game counts once for each conference involved (Big Ten vs. SEC counts toward
     both), so these rows add up to more than the overall record. Most conferences have only a few dozen
     games so far, too few to say the model is better or worse in one than another yet.</p>
+  </div>
+  <div id="perf-type" class="perf-panel" hidden>
+    {game_type_html}
+    <p class="footnote">Conference championships, Army&ndash;Navy, bowls and the playoff are tracked
+    separately because they may need their own rules later. The model treats them like any other game
+    for now. Each game counts once.</p>
   </div>
 
   <h2>Weekly Trends</h2>
@@ -1284,11 +1346,12 @@ def main():
     weekly = fetch_weekly_performance(conn, cutoffs)
     rankings = fetch_ap_rankings(conn)
     conferences = fetch_conference_performance(conn)
+    game_type_rows = fetch_game_type_performance(conn)
     themes = load_team_themes()
 
     OUTPUT_PATH.parent.mkdir(exist_ok=True)
     OUTPUT_PATH.write_text(build_html(upcoming, results, summary, bankroll, weekly, cutoffs, rankings,
-                                      conferences, themes))
+                                      conferences, game_type_rows, themes))
     print(f"Wrote {OUTPUT_PATH} ({len(upcoming)} upcoming, {len(results)} completed, "
           f"{len(weekly)} week(s) tracked, bankroll ${bankroll:.2f})")
 
