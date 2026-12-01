@@ -139,6 +139,7 @@
   <div class="seg-toggle">
     <button type="button" class="seg-btn active" data-perf="week" aria-pressed="true">By week</button>
     <button type="button" class="seg-btn" data-perf="conf" aria-pressed="false">By conference</button>
+    <button type="button" class="seg-btn" data-perf="type" aria-pressed="false">By game type</button>
   </div>
   <div id="perf-week" class="perf-panel"><div class="table-wrap"><table class="weekly-table">
       <thead><tr><th>Week</th><th>Moneyline</th><th>Spread</th></tr></thead>
@@ -152,6 +153,15 @@
     <p class="footnote">A game counts once for each conference involved (Big Ten vs. SEC counts toward
     both), so these rows add up to more than the overall record. Most conferences have only a few dozen
     games so far, too few to say the model is better or worse in one than another yet.</p>
+  </div>
+  <div id="perf-type" class="perf-panel" hidden>
+    <div class="table-wrap"><table class="weekly-table conf-table">
+      <thead><tr><th>Game type</th><th>Games</th><th>Moneyline</th><th>Spread</th></tr></thead>
+      <tbody><tr><td>Regular season</td><td>891</td><td>669-222 <span class="pct">(75%)</span></td><td>409-424-16 <span class="pct">(49%)</span></td></tr></tbody>
+    </table></div>
+    <p class="footnote">Conference championships, Army&ndash;Navy, bowls and the playoff are tracked
+    separately because they may need their own rules later. The model treats them like any other game
+    for now. Each game counts once.</p>
   </div>
 
   <h2>Weekly Trends</h2>
@@ -191,7 +201,7 @@
       <span id="filter-count" class="filter-count"></span>
     </div>
     <p id="filter-empty" class="empty" style="display:none">No games match this filter.</p>
-    <div id="upcoming-list"><details class="week-group" open><summary><span class="week-title">2026 Week 14</span><span class="week-record">7 games</span></summary><div class="week-cards">
+    <div id="upcoming-list"><details class="week-group" open><summary><span class="week-title">2026 Conference Championships</span><span class="week-record">7 games</span></summary><div class="week-cards">
     <div class="card" data-teams="Liberty|Jacksonville State" data-confs="Conference USA|Conference USA" data-ranked="1">
       <div class="matchup">Jacksonville State @ No. 22 Liberty</div>
       <div class="kickoff">Fri Dec 4, 7:00 PM EST</div>
@@ -11932,7 +11942,7 @@
     win probability against any opponent -- that conversion, not the raw rating number, is what actually
     drives the model. Home teams get a flat +65 rating bonus before that calculation, an unvalidated
     placeholder rather than a measured home-field value, same caveat as the confidence tiers above.</p>
-    <p>Generated 2026-11-29 22:08 UTC.</p>
+    <p>Generated 2026-12-01 03:51 UTC.</p>
   </footer>
 </div>
 <script>
