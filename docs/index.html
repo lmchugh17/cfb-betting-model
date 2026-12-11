@@ -195,8 +195,8 @@
 
   <div id="tab-upcoming" class="tab-panel">
     <div class="filter-row">
-      <label>Team <select id="team-filter"><option value="">All Teams</option><option value="Army">Army</option><option value="Buffalo">Buffalo</option><option value="Kennesaw State">Kennesaw State</option><option value="Navy">Navy</option><option value="North Texas">North Texas</option><option value="Tulsa">Tulsa</option></select></label>
-      <label>Conference <select id="conf-filter"><option value="">All Conferences</option><option value="American Athletic">American Athletic</option><option value="Conference USA">Conference USA</option><option value="Mid-American">Mid-American</option></select></label>
+      <label>Team <select id="team-filter"><option value="">All Teams</option><option value="Army">Army</option><option value="Buffalo">Buffalo</option><option value="Fresno State">Fresno State</option><option value="Kennesaw State">Kennesaw State</option><option value="Navy">Navy</option><option value="North Texas">North Texas</option><option value="South Alabama">South Alabama</option><option value="Tulsa">Tulsa</option></select></label>
+      <label>Conference <select id="conf-filter"><option value="">All Conferences</option><option value="American Athletic">American Athletic</option><option value="Conference USA">Conference USA</option><option value="Mid-American">Mid-American</option><option value="Pac-12">Pac-12</option><option value="Sun Belt">Sun Belt</option></select></label>
       <label class="checkbox-label"><input type="checkbox" id="top25-filter"> Top 25 Only</label>
       <span id="filter-count" class="filter-count"></span>
     </div>
@@ -214,7 +214,7 @@
       <ul class="bullets"><li>Army carries a 27-point ELO advantage over Navy (1591 vs. 1564), the main input behind the model favoring Army.</li><li>Navy has the better recent scoring margin over the last four games (-4.0 vs. Army's -2.2), running against the pick.</li><li>Over their last five meetings, Navy has outscored Army by an average of 2.8 points per game.</li><li>Navy has covered the spread in 40% of its last five games, a mixed recent ATS signal.</li><li>The model's 0.8-point edge over the market produces a 48% cover probability, under the 52.2% break-even at -109 -- bet sizing calls for no action here.</li></ul>
       <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">51%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">51%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">50%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">59%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">50%</span></div></details>
       
-    </div></div></details><details class="week-group"><summary><span class="week-title">2026 Bowls</span><span class="week-record">2 games</span></summary><div class="week-cards">
+    </div></div></details><details class="week-group"><summary><span class="week-title">2026 Bowls</span><span class="week-record">3 games</span></summary><div class="week-cards">
     <div class="card" data-teams="Tulsa|Kennesaw State" data-confs="American Athletic|Conference USA" data-ranked="0">
       <div class="matchup">Kennesaw State @ Tulsa</div>
       <div class="kickoff">Tue Dec 15, 5:30 PM EST</div>
@@ -228,7 +228,7 @@
       <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">81%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">65%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">70%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">73%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">63%</span></div></details>
       
     </div>
-    <div class="card" data-teams="Buffalo|North Texas" data-confs="Mid-American|American Athletic" data-ranked="0">
+    <div class="card" data-teams="Buffalo|North Texas" data-confs="American Athletic|Mid-American" data-ranked="0">
       <div class="matchup">North Texas @ Buffalo</div>
       <div class="kickoff">Tue Dec 15, 9:00 PM EST</div>
       <div class="prediction-line">Model: Buffalo by -0.7 (49% win prob) &middot; Market: North Texas by 11.5</div>
@@ -239,6 +239,19 @@
       <div class="tldr">The model takes Buffalo and the 11.5 points, a 10.8-point edge driven by Buffalo's +11.8 scoring margin over its last four games against a market line pricing this as a near-blowout for North Texas, with high confidence behind the pick.</div>
       <ul class="bullets"><li>Buffalo has outscored opponents by 11.8 points per game over its last four, while North Texas has been outscored by 2.2 over the same span.</li><li>The model projects a near-even game (Buffalo by 0.7), putting the 11.5-point market line 10.8 points off the model's number.</li><li>North Texas holds a 15.1-point edge in opponent-adjusted margin (-11.1 vs. +4.0) and has faced tougher competition (-3.1 average opponent rating vs. -15.9), the main case against the pick.</li><li>Pre-game ELO gives Buffalo just a 41% win probability, the weakest of the factors behind this pick, which leans on the margin-based signals instead.</li><li>The pick carries a high confidence tier and 58.5% cover probability, supporting the full 2% Kelly-capped stake.</li></ul>
       <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">46%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">44%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">46%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">48%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">54%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="Fresno State|South Alabama" data-confs="Pac-12|Sun Belt" data-ranked="0">
+      <div class="matchup">South Alabama @ Fresno State</div>
+      <div class="kickoff">Wed Dec 16, 7:30 PM EST</div>
+      <div class="prediction-line">Model: Fresno State by +5.7 (66% win prob) &middot; Market: Fresno State by 4.8</div>
+      <div class="pick-line">Moneyline pick: <strong>Fresno State</strong> (66% win prob) <span class="tier tier-medium">MEDIUM Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>Fresno State -4.8 <span class="odds">(-109)</span></strong> <span class="tier tier-nobet-breakeven">NO BET</span></div>
+      
+      <div class="wager-line">No bet &middot; cover probability 48% doesn&rsquo;t clear the 52.2% break-even at this price</div>
+      <div class="tldr">Model favors Fresno State -4.75, but the edge over the market line is only 1.0 point on a low-confidence pick, and the calibrated cover probability of 48.2% sits below break-even, making this a no-bet.</div>
+      <ul class="bullets"><li>Pre-game ELO gives Fresno State just a 55% win probability — close to a coin flip, not a decisive signal.</li><li>Over the last four games, Fresno State has outscored opponents by 5.8 points per game on average, while South Alabama's margin is -7.5.</li><li>Adjusted for opponent strength, Fresno State rates 8.3 points better than South Alabama (+0.9 vs. -7.4), the strongest factor behind the model's lean.</li><li>Fresno State's ELO edge is a modest 38 points (1554 vs. 1516), and the model's edge over the market line is only 1.0 point — consistent with the low-confidence tier.</li><li>The calibrated cover probability is 48.2%, below the -109 break-even of 52.2%, so this is a no-bet rather than a recommended wager.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">68%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">64%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">62%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">61%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">56%</span></div></details>
       
     </div></div></details></div>
   </div>
@@ -12020,7 +12033,7 @@
     win probability against any opponent -- that conversion, not the raw rating number, is what actually
     drives the model. Home teams get a flat +65 rating bonus before that calculation, an unvalidated
     placeholder rather than a measured home-field value, same caveat as the confidence tiers above.</p>
-    <p>Generated 2026-12-10 16:07 UTC.</p>
+    <p>Generated 2026-12-11 16:07 UTC.</p>
   </footer>
 </div>
 <script>
