@@ -195,8 +195,8 @@
 
   <div id="tab-upcoming" class="tab-panel">
     <div class="filter-row">
-      <label>Team <select id="team-filter"><option value="">All Teams</option><option value="Army">Army</option><option value="Buffalo">Buffalo</option><option value="Fresno State">Fresno State</option><option value="Kennesaw State">Kennesaw State</option><option value="Navy">Navy</option><option value="North Texas">North Texas</option><option value="South Alabama">South Alabama</option><option value="Tulsa">Tulsa</option></select></label>
-      <label>Conference <select id="conf-filter"><option value="">All Conferences</option><option value="American Athletic">American Athletic</option><option value="Conference USA">Conference USA</option><option value="Mid-American">Mid-American</option><option value="Pac-12">Pac-12</option><option value="Sun Belt">Sun Belt</option></select></label>
+      <label>Team <select id="team-filter"><option value="">All Teams</option><option value="Army">Army</option><option value="Buffalo">Buffalo</option><option value="Florida Atlantic">Florida Atlantic</option><option value="Fresno State">Fresno State</option><option value="Kennesaw State">Kennesaw State</option><option value="Navy">Navy</option><option value="North Texas">North Texas</option><option value="South Alabama">South Alabama</option><option value="Tulsa">Tulsa</option><option value="UConn">UConn</option></select></label>
+      <label>Conference <select id="conf-filter"><option value="">All Conferences</option><option value="American Athletic">American Athletic</option><option value="Conference USA">Conference USA</option><option value="FBS Independents">FBS Independents</option><option value="Mid-American">Mid-American</option><option value="Pac-12">Pac-12</option><option value="Sun Belt">Sun Belt</option></select></label>
       <label class="checkbox-label"><input type="checkbox" id="top25-filter"> Top 25 Only</label>
       <span id="filter-count" class="filter-count"></span>
     </div>
@@ -214,7 +214,7 @@
       <ul class="bullets"><li>Army carries a 27-point ELO advantage over Navy (1591 vs. 1564), the main input behind the model favoring Army.</li><li>Navy has the better recent scoring margin over the last four games (-4.0 vs. Army's -2.2), running against the pick.</li><li>Over their last five meetings, Navy has outscored Army by an average of 2.8 points per game.</li><li>Navy has covered the spread in 40% of its last five games, a mixed recent ATS signal.</li><li>The model's 0.8-point edge over the market produces a 48% cover probability, under the 52.2% break-even at -109 -- bet sizing calls for no action here.</li></ul>
       <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">51%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">51%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">50%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">59%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">50%</span></div></details>
       
-    </div></div></details><details class="week-group"><summary><span class="week-title">2026 Bowls</span><span class="week-record">3 games</span></summary><div class="week-cards">
+    </div></div></details><details class="week-group"><summary><span class="week-title">2026 Bowls</span><span class="week-record">4 games</span></summary><div class="week-cards">
     <div class="card" data-teams="Tulsa|Kennesaw State" data-confs="American Athletic|Conference USA" data-ranked="0">
       <div class="matchup">Kennesaw State @ Tulsa</div>
       <div class="kickoff">Tue Dec 15, 5:30 PM EST</div>
@@ -252,6 +252,19 @@
       <div class="tldr">Model favors Fresno State -4.75, but the edge over the market line is only 1.0 point on a low-confidence pick, and the calibrated cover probability of 48.2% sits below break-even, making this a no-bet.</div>
       <ul class="bullets"><li>Pre-game ELO gives Fresno State just a 55% win probability — close to a coin flip, not a decisive signal.</li><li>Over the last four games, Fresno State has outscored opponents by 5.8 points per game on average, while South Alabama's margin is -7.5.</li><li>Adjusted for opponent strength, Fresno State rates 8.3 points better than South Alabama (+0.9 vs. -7.4), the strongest factor behind the model's lean.</li><li>Fresno State's ELO edge is a modest 38 points (1554 vs. 1516), and the model's edge over the market line is only 1.0 point — consistent with the low-confidence tier.</li><li>The calibrated cover probability is 48.2%, below the -109 break-even of 52.2%, so this is a no-bet rather than a recommended wager.</li></ul>
       <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">68%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">64%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">62%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">61%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">56%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="Florida Atlantic|UConn" data-confs="American Athletic|FBS Independents" data-ranked="0">
+      <div class="matchup">UConn @ Florida Atlantic</div>
+      <div class="kickoff">Fri Dec 18, 11:00 AM EST</div>
+      <div class="prediction-line">Model: Florida Atlantic by +2.7 (56% win prob) &middot; Market: UConn by 3.0</div>
+      <div class="pick-line">Moneyline pick: <strong>Florida Atlantic</strong> (56% win prob) <span class="tier tier-low">LOW Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>Florida Atlantic +3.0 <span class="odds">(-115)</span></strong> <span class="tier tier-nobet-breakeven">NO BET</span></div>
+      
+      <div class="wager-line">No bet &middot; cover probability 53% doesn&rsquo;t clear the 53.5% break-even at this price</div>
+      <div class="tldr">Florida Atlantic +3 is the spread pick, a 5.7-point model edge over the market line, but it's a no-bet: the calibrated 53.2% cover probability sits just under the 53.5% break-even at -115.</div>
+      <ul class="bullets"><li>Florida Atlantic has outscored opponents by 15.2 points per game over its last four, compared to a 5.5-point margin for UConn in the same span.</li><li>UConn has won the last two meetings between these teams by an average of 18.5 points, the single largest factor working against the Florida Atlantic side.</li><li>Adjusted for opponent strength, UConn still rates ahead by only 0.6 points of margin (-2.0 for Florida Atlantic, -1.3 for UConn) -- a thin gap, not a decisive one.</li><li>UConn is coming off a 20-day bye, extra rest the model weighs against Florida Atlantic.</li><li>Recent yards-per-play splits are close, 6.4 for UConn to 6.6 for Florida Atlantic, with UConn holding the edge.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">53%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">51%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">55%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">58%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">52%</span></div></details>
       
     </div></div></details></div>
   </div>
@@ -12033,7 +12046,7 @@
     win probability against any opponent -- that conversion, not the raw rating number, is what actually
     drives the model. Home teams get a flat +65 rating bonus before that calculation, an unvalidated
     placeholder rather than a measured home-field value, same caveat as the confidence tiers above.</p>
-    <p>Generated 2026-12-11 16:07 UTC.</p>
+    <p>Generated 2026-12-12 16:07 UTC.</p>
   </footer>
 </div>
 <script>
