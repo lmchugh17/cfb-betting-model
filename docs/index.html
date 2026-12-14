@@ -195,8 +195,8 @@
 
   <div id="tab-upcoming" class="tab-panel">
     <div class="filter-row">
-      <label>Team <select id="team-filter"><option value="">All Teams</option><option value="Alabama">Alabama</option><option value="BYU">BYU</option><option value="Buffalo">Buffalo</option><option value="Cincinnati">Cincinnati</option><option value="Florida Atlantic">Florida Atlantic</option><option value="Fresno State">Fresno State</option><option value="Indiana">Indiana</option><option value="Kennesaw State">Kennesaw State</option><option value="North Texas">North Texas</option><option value="South Alabama">South Alabama</option><option value="Tulsa">Tulsa</option><option value="UConn">UConn</option></select></label>
-      <label>Conference <select id="conf-filter"><option value="">All Conferences</option><option value="American Athletic">American Athletic</option><option value="Big 12">Big 12</option><option value="Big Ten">Big Ten</option><option value="Conference USA">Conference USA</option><option value="FBS Independents">FBS Independents</option><option value="Mid-American">Mid-American</option><option value="Pac-12">Pac-12</option><option value="SEC">SEC</option><option value="Sun Belt">Sun Belt</option></select></label>
+      <label>Team <select id="team-filter"><option value="">All Teams</option><option value="Alabama">Alabama</option><option value="BYU">BYU</option><option value="Boise State">Boise State</option><option value="Buffalo">Buffalo</option><option value="Cincinnati">Cincinnati</option><option value="Florida Atlantic">Florida Atlantic</option><option value="Fresno State">Fresno State</option><option value="Indiana">Indiana</option><option value="Iowa">Iowa</option><option value="Kennesaw State">Kennesaw State</option><option value="Miami">Miami</option><option value="North Texas">North Texas</option><option value="South Alabama">South Alabama</option><option value="Tennessee">Tennessee</option><option value="Texas">Texas</option><option value="Texas Tech">Texas Tech</option><option value="Tulsa">Tulsa</option><option value="UConn">UConn</option></select></label>
+      <label>Conference <select id="conf-filter"><option value="">All Conferences</option><option value="ACC">ACC</option><option value="American Athletic">American Athletic</option><option value="Big 12">Big 12</option><option value="Big Ten">Big Ten</option><option value="Conference USA">Conference USA</option><option value="FBS Independents">FBS Independents</option><option value="Mid-American">Mid-American</option><option value="Pac-12">Pac-12</option><option value="SEC">SEC</option><option value="Sun Belt">Sun Belt</option></select></label>
       <label class="checkbox-label"><input type="checkbox" id="top25-filter"> Top 25 Only</label>
       <span id="filter-count" class="filter-count"></span>
     </div>
@@ -266,7 +266,7 @@
       <ul class="bullets"><li>Pre-game ELO alone gives Alabama an 81% win probability, the model's strongest single signal here.</li><li>Alabama has outscored opponents by 18.2 points per game over its last four; Cincinnati's margin over the same span is -15.0.</li><li>Adjusted for schedule strength, Alabama's season-long margin (+32.2) beats Cincinnati's (+3.8) by 28.3 points, so the gap holds up against quality of opponent.</li><li>Alabama carries a 249-point ELO edge overall (1770 vs. 1521).</li><li>Cincinnati enters off a 20-day bye, its longest break of the season.</li><li>Confidence is high, with a 56.3% calibrated cover probability clearing the 52.4% break-even at -112, supporting a 1.8%-of-bankroll stake.</li></ul>
       <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">94%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">90%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">94%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">93%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">86%</span></div></details>
       
-    </div></div></details><details class="week-group"><summary><span class="week-title">2026 College Football Playoff</span><span class="week-record">1 game</span></summary><div class="week-cards">
+    </div></div></details><details class="week-group"><summary><span class="week-title">2026 College Football Playoff</span><span class="week-record">4 games</span></summary><div class="week-cards">
     <div class="card" data-teams="BYU|Indiana" data-confs="Big 12|Big Ten" data-ranked="1">
       <div class="matchup">No. 8 Indiana @ No. 10 BYU</div>
       <div class="kickoff">Fri Dec 18, 8:00 PM EST</div>
@@ -278,6 +278,45 @@
       <div class="tldr">BYU -1.5 is a low-confidence lean on a thin 1.7-point edge, undercut by ELO, recent form, rest, and yards-per-play all favoring Indiana, so the sizing model flags it as no bet.</div>
       <ul class="bullets"><li>Pre-game ELO alone gives BYU just a 48% win probability, so the model's overall 55% win projection leans on factors outside ELO.</li><li>Indiana carries an 80-point ELO edge overall (1833 vs. 1753).</li><li>Indiana has the edge in recent form: a 12.0-point scoring margin over its last four games versus BYU's 11.8, and 6.5 yards per play versus BYU's 6.1.</li><li>Indiana enters off a 13-day bye.</li><li>Confidence is low, and the calibrated 48.97% cover probability sits below the 52.4% break-even at -110 -- the sizing model calls this a no-bet.</li></ul>
       <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">55%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">50%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">57%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">56%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">49%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="Tennessee|Iowa" data-confs="SEC|Big Ten" data-ranked="1">
+      <div class="matchup">No. 11 Iowa @ No. 7 Tennessee</div>
+      <div class="kickoff">Sat Dec 19, 12:00 PM EST</div>
+      <div class="prediction-line">Model: Tennessee by +0.8 (68% win prob) &middot; Market: Tennessee by 4.0</div>
+      <div class="pick-line">Moneyline pick: <strong>Tennessee</strong> (68% win prob) <span class="tier tier-medium">MEDIUM Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>Iowa +4.0 <span class="odds">(-110)</span></strong> <span class="tier tier-nobet-breakeven">NO BET</span></div>
+      
+      <div class="wager-line">No bet &middot; cover probability 51% doesn&rsquo;t clear the 52.4% break-even at this price</div>
+      <div class="tldr">The model takes Iowa +4 at Tennessee, but the edge is thin enough (50.6% cover probability) that the sizing model calls no bet.</div>
+      <ul class="bullets"><li>Iowa has the edge in recent scoring margin over its last four games (17.8 vs. 19.0) and in yards per play (5.2 vs. 5.5).</li><li>Iowa has covered the spread in each of its last five games.</li><li>Tennessee has outscored Iowa by an average of 26.0 points over their last two meetings, a result that cuts against this pick.</li><li>Iowa enters off a bye week with 22 days of rest.</li><li>The model's projected margin (Tennessee by 0.8) implies only a 3.2-point edge against the market's 4-point line, a 50.6% cover probability below the 52.4% break-even price at -110, so the model recommends no bet despite leaning Iowa.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">70%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">61%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">64%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">62%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">60%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="Texas|Boise State" data-confs="SEC|Pac-12" data-ranked="1">
+      <div class="matchup">No. 21 Boise State @ No. 5 Texas</div>
+      <div class="kickoff">Sat Dec 19, 3:30 PM EST</div>
+      <div class="prediction-line">Model: Texas by +10.8 (74% win prob) &middot; Market: Texas by 18.8</div>
+      <div class="pick-line">Moneyline pick: <strong>Texas</strong> (74% win prob) <span class="tier tier-medium">MEDIUM Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>Boise State +18.8 <span class="odds">(-110)</span></strong> <span class="tier tier-high">HIGH Confidence</span></div>
+      
+      <div class="wager-line">Recommended wager: <strong>$14.65</strong> (1.7% of $874.97 paper bankroll, 25% Kelly capped at 2%) &middot; cover probability 56%</div>
+      <div class="tldr">Boise State +18.75 is a high-confidence spread pick, driven by an 8-point gap between the model's projected margin and Texas's market line, not by Boise State being the better team.</div>
+      <ul class="bullets"><li>Texas rates far ahead once schedule strength is factored in, outrating Boise State by 21.6 points of opponent-adjusted margin (+33.1 vs. +11.5), and has faced tougher recent competition (average opponent rating +25.8 vs. -4.4).</li><li>Pre-game ELO gives Texas a 66% win probability, and Texas also holds a scoring-margin edge over its last four games (9.0 vs. 8.8).</li><li>Despite that gap, the model's projected margin (Texas by 10.8) falls 8 points short of the market's 18.75-point line, which is the source of the edge on Boise State.</li><li>Boise State has covered the spread in just 20% of its last five games, a mark that argues against its side even as the model leans that way on price.</li><li>Cover probability is 55.6%, and the sizing model recommends a 1.7% bankroll stake under the high-confidence tier.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">79%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">71%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">69%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">68%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">63%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="Miami|Texas Tech" data-confs="ACC|Big 12" data-ranked="1">
+      <div class="matchup">No. 9 Texas Tech @ No. 6 Miami</div>
+      <div class="kickoff">Sat Dec 19, 7:30 PM EST</div>
+      <div class="prediction-line">Model: Miami by +8.6 (73% win prob) &middot; Market: Miami by 7.0</div>
+      <div class="pick-line">Moneyline pick: <strong>Miami</strong> (73% win prob) <span class="tier tier-medium">MEDIUM Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>Miami -7.0 <span class="odds">(-111)</span></strong> <span class="tier tier-nobet-breakeven">NO BET</span></div>
+      
+      <div class="wager-line">No bet &middot; cover probability 49% doesn&rsquo;t clear the 52.6% break-even at this price</div>
+      <div class="tldr">The model's price-based edge narrowly favors Miami -7, but at only 48.9% cover probability and a low confidence tier, the sizing model calls no bet.</div>
+      <ul class="bullets"><li>The model's projected margin (Miami by 8.6) is just 1.6 points over the market's 7-point line, a thin edge reflected in the low confidence tier.</li><li>Texas Tech has faced tougher recent competition than Miami (average opponent rating +18.3 vs. +9.0) and has covered the spread in 80% of its last five games.</li><li>Pre-game ELO still gives Miami a 63% win probability.</li><li>Texas Tech holds the better recent scoring margin over the last four games (12.5 vs. 13.8) and enters off a bye week with 15 days of rest.</li><li>Cover probability is 48.9%, below the 52.6% break-even price at -111, so the sizing model recommends no bet.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">71%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">67%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">73%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">75%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">60%</span></div></details>
       
     </div></div></details></div>
   </div>
@@ -12072,7 +12111,7 @@
     win probability against any opponent -- that conversion, not the raw rating number, is what actually
     drives the model. Home teams get a flat +65 rating bonus before that calculation, an unvalidated
     placeholder rather than a measured home-field value, same caveat as the confidence tiers above.</p>
-    <p>Generated 2026-12-13 16:07 UTC.</p>
+    <p>Generated 2026-12-14 16:07 UTC.</p>
   </footer>
 </div>
 <script>
