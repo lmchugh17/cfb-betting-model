@@ -195341,3 +195341,377 @@ b068208fbe9e48086225135cd7490938,2026-12-04T21:27:20Z,2026-12-05T17:00:00Z,Buffa
 12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-05T21:15:43Z,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,2636,249,bovada,spreads,UTSA Roadrunners,-108.0,-4.5
 12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-05T21:15:43Z,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,2636,249,bovada,totals,Over,-115.0,57.5
 12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-05T21:15:43Z,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,2636,249,bovada,totals,Under,-105.0,57.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-02T00:42:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,h2h,Army Black Knights,120.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-02T00:42:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,h2h,Navy Midshipmen,-142.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-02T00:42:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,spreads,Army Black Knights,-110.0,2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-02T00:42:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,spreads,Navy Midshipmen,-110.0,-2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-02T00:42:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,totals,Over,-108.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-02T00:42:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,totals,Under,-112.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-02T00:45:30Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,h2h,Army Black Knights,120.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-02T00:45:30Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,h2h,Navy Midshipmen,-142.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-02T00:45:30Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,spreads,Army Black Knights,-110.0,2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-02T00:45:30Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,spreads,Navy Midshipmen,-110.0,-2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-02T00:45:30Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,totals,Over,-108.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-02T00:45:30Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,totals,Under,-112.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-02T03:00:56Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,h2h,Army Black Knights,120.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-02T03:00:56Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,h2h,Navy Midshipmen,-142.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-02T03:00:56Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,spreads,Army Black Knights,-110.0,2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-02T03:00:56Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,spreads,Navy Midshipmen,-110.0,-2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-02T03:00:56Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,totals,Over,-108.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-02T03:00:56Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,totals,Under,-112.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-02T17:03:47Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,h2h,Army Black Knights,120.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-02T17:03:47Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,h2h,Navy Midshipmen,-142.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-02T17:03:47Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,spreads,Army Black Knights,-110.0,2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-02T17:03:47Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,spreads,Navy Midshipmen,-110.0,-2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-02T17:03:47Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,totals,Over,-108.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-02T17:03:47Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,totals,Under,-112.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-03T16:58:24Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,h2h,Army Black Knights,120.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-03T16:58:24Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,h2h,Navy Midshipmen,-142.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-03T16:58:24Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,spreads,Army Black Knights,-110.0,2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-03T16:58:24Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,spreads,Navy Midshipmen,-110.0,-2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-03T16:58:24Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,totals,Over,-108.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-03T16:58:24Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,totals,Under,-112.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-04T16:47:27Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,h2h,Army Black Knights,120.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-04T16:47:27Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,h2h,Navy Midshipmen,-142.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-04T16:47:27Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,spreads,Army Black Knights,-110.0,2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-04T16:47:27Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,spreads,Navy Midshipmen,-110.0,-2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-04T16:47:27Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,totals,Over,-108.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-04T16:47:27Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,totals,Under,-112.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-05T15:52:31Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,h2h,Army Black Knights,120.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-05T15:52:31Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,h2h,Navy Midshipmen,-142.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-05T15:52:31Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,spreads,Army Black Knights,-110.0,2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-05T15:52:31Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,spreads,Navy Midshipmen,-110.0,-2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-05T15:52:31Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,totals,Over,-108.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-09-05T15:52:31Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,totals,Under,-112.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-11-29T21:15:24Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,h2h,Army Black Knights,-115.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-11-29T21:15:24Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,h2h,Navy Midshipmen,-105.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-11-29T21:15:24Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,spreads,Army Black Knights,-105.0,-1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-11-29T21:15:24Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,spreads,Navy Midshipmen,-115.0,1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-11-29T21:15:24Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,totals,Over,-110.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-11-29T21:15:24Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,totals,Under,-110.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-11-29T21:15:24Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,h2h,Army Black Knights,-108.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-11-29T21:15:24Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,h2h,Navy Midshipmen,-110.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-11-29T21:15:24Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,spreads,Army Black Knights,-116.0,1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-11-29T21:15:24Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,spreads,Navy Midshipmen,-104.0,-1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-11-29T21:15:24Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,totals,Over,-105.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-11-29T21:15:24Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,totals,Under,-115.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-11-29T21:15:24Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,h2h,Army Black Knights,-118.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-11-29T21:15:24Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,h2h,Navy Midshipmen,-105.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-11-29T21:15:24Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,spreads,Army Black Knights,-112.0,-1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-11-29T21:15:24Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,spreads,Navy Midshipmen,-110.0,1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-11-29T21:15:24Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,totals,Over,-112.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-11-29T21:15:24Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,totals,Under,-112.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-11-29T21:15:24Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,h2h,Army Black Knights,-110.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-11-29T21:15:24Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,h2h,Navy Midshipmen,-108.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-11-29T21:15:24Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,spreads,Army Black Knights,-108.0,-1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-11-29T21:15:24Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,spreads,Navy Midshipmen,-110.0,1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-11-29T21:15:24Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,totals,Over,-105.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-11-29T21:15:24Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,totals,Under,-112.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-01T03:45:53Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,h2h,Army Black Knights,-115.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-01T03:45:53Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,h2h,Navy Midshipmen,-105.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-01T03:45:53Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,spreads,Army Black Knights,-105.0,-1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-01T03:45:53Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,spreads,Navy Midshipmen,-115.0,1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-01T03:45:53Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,totals,Over,-110.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-01T03:45:53Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,totals,Under,-110.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-01T03:45:53Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,h2h,Army Black Knights,-111.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-01T03:45:53Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,h2h,Navy Midshipmen,-108.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-01T03:45:53Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,spreads,Army Black Knights,-120.0,1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-01T03:45:53Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,spreads,Navy Midshipmen,100.0,-1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-01T03:45:53Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,totals,Over,-105.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-01T03:45:53Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,totals,Under,-115.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-01T03:45:53Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,h2h,Army Black Knights,-121.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-01T03:45:53Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,h2h,Navy Midshipmen,-103.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-01T03:45:53Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,spreads,Army Black Knights,-110.0,-1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-01T03:45:53Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,spreads,Navy Midshipmen,-113.0,1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-01T03:45:53Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,totals,Over,-115.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-01T03:45:53Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,totals,Under,-108.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-01T03:45:53Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,h2h,Army Black Knights,-110.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-01T03:45:53Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,h2h,Navy Midshipmen,-108.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-01T03:45:53Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,spreads,Army Black Knights,-108.0,-1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-01T03:45:53Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,spreads,Navy Midshipmen,-110.0,1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-01T03:45:53Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,totals,Over,-108.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-01T03:45:53Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,totals,Under,-110.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T08:16:18Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,h2h,Army Black Knights,-115.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T08:16:18Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,h2h,Navy Midshipmen,-105.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T08:16:18Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,spreads,Army Black Knights,-105.0,-1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T08:16:18Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,spreads,Navy Midshipmen,-115.0,1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T08:16:18Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,totals,Over,-110.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T08:16:18Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,totals,Under,-110.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T08:16:18Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,h2h,Army Black Knights,-111.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T08:16:18Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,h2h,Navy Midshipmen,-108.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T08:16:18Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,spreads,Army Black Knights,-120.0,1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T08:16:18Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,spreads,Navy Midshipmen,100.0,-1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T08:16:18Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,totals,Over,-105.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T08:16:18Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,totals,Under,-115.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T08:16:18Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,h2h,Army Black Knights,-121.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T08:16:18Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,h2h,Navy Midshipmen,-103.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T08:16:18Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,spreads,Army Black Knights,-110.0,-1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T08:16:18Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,spreads,Navy Midshipmen,-113.0,1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T08:16:18Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,totals,Over,-115.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T08:16:18Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,totals,Under,-108.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T08:16:18Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,h2h,Army Black Knights,-112.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T08:16:18Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,h2h,Navy Midshipmen,-108.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T08:16:18Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,spreads,Army Black Knights,-108.0,-1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T08:16:18Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,spreads,Navy Midshipmen,-110.0,1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T08:16:18Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,totals,Over,-108.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T08:16:18Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,totals,Under,-110.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T21:27:20Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,h2h,Army Black Knights,-115.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T21:27:20Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,h2h,Navy Midshipmen,-105.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T21:27:20Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,spreads,Army Black Knights,-105.0,-1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T21:27:20Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,spreads,Navy Midshipmen,-115.0,1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T21:27:20Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,totals,Over,-110.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T21:27:20Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,totals,Under,-110.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T21:27:20Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,h2h,Army Black Knights,-111.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T21:27:20Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,h2h,Navy Midshipmen,-108.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T21:27:20Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,spreads,Army Black Knights,-120.0,1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T21:27:20Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,spreads,Navy Midshipmen,100.0,-1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T21:27:20Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,totals,Over,-105.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T21:27:20Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,totals,Under,-115.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T21:27:20Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,h2h,Army Black Knights,-125.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T21:27:20Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,h2h,Navy Midshipmen,102.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T21:27:20Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,spreads,Army Black Knights,-114.0,-1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T21:27:20Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,spreads,Navy Midshipmen,-109.0,1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T21:27:20Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,totals,Over,-121.0,39.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T21:27:20Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,totals,Under,-103.0,39.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T21:27:20Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,h2h,Army Black Knights,-112.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T21:27:20Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,h2h,Navy Midshipmen,-108.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T21:27:20Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,spreads,Army Black Knights,-108.0,-1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T21:27:20Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,spreads,Navy Midshipmen,-110.0,1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T21:27:20Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,totals,Over,-108.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-04T21:27:20Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,totals,Under,-110.0,40.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,h2h,Army Black Knights,-115.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,h2h,Navy Midshipmen,-105.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,spreads,Army Black Knights,-105.0,-1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,spreads,Navy Midshipmen,-115.0,1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,totals,Over,-110.0,38.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,totals,Under,-110.0,38.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,h2h,Army Black Knights,-113.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,h2h,Navy Midshipmen,-106.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,spreads,Army Black Knights,-120.0,1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,spreads,Navy Midshipmen,100.0,-1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,totals,Over,-120.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,totals,Under,100.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,h2h,Army Black Knights,-125.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,h2h,Navy Midshipmen,102.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,spreads,Army Black Knights,-114.0,-1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,spreads,Navy Midshipmen,-109.0,1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,totals,Over,-121.0,39.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,totals,Under,-103.0,39.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,h2h,Army Black Knights,-112.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,h2h,Navy Midshipmen,-105.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,spreads,Army Black Knights,-110.0,-1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,spreads,Navy Midshipmen,-108.0,1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,totals,Over,-105.0,38.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,totals,Under,-112.0,38.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,lowvig,spreads,Army Black Knights,-106.0,0.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,lowvig,spreads,Navy Midshipmen,-106.0,0.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,lowvig,totals,Over,-103.0,38.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,lowvig,totals,Under,-114.0,38.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betonlineag,spreads,Army Black Knights,-110.0,0.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betonlineag,spreads,Navy Midshipmen,-110.0,0.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betonlineag,totals,Over,-105.0,38.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-05T21:15:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betonlineag,totals,Under,-115.0,38.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,h2h,Army Black Knights,-112.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,h2h,Navy Midshipmen,-108.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,spreads,Army Black Knights,-102.0,-1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,spreads,Navy Midshipmen,-118.0,1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,totals,Over,100.0,38.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,totals,Under,-120.0,38.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,h2h,Army Black Knights,-111.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,h2h,Navy Midshipmen,-108.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,spreads,Army Black Knights,-104.0,-1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,spreads,Navy Midshipmen,-116.0,1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,totals,Over,-120.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,totals,Under,100.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,h2h,Army Black Knights,-120.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,h2h,Navy Midshipmen,-104.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,spreads,Army Black Knights,-114.0,-1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,spreads,Navy Midshipmen,-109.0,1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,totals,Over,-114.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,totals,Under,-109.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,h2h,Army Black Knights,-110.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,h2h,Navy Midshipmen,-108.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,spreads,Army Black Knights,-108.0,-1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,spreads,Navy Midshipmen,-110.0,1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,totals,Over,-115.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,totals,Under,-102.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,lowvig,spreads,Army Black Knights,-106.0,-1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,lowvig,spreads,Navy Midshipmen,-106.0,1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,lowvig,totals,Over,-108.0,38.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,lowvig,totals,Under,-108.0,38.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betonlineag,spreads,Army Black Knights,-110.0,-1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betonlineag,spreads,Navy Midshipmen,-110.0,1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betonlineag,totals,Over,-110.0,38.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betonlineag,totals,Under,-110.0,38.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betus,spreads,Army Black Knights,-110.0,-1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betus,spreads,Navy Midshipmen,-110.0,1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betus,totals,Over,-110.0,38.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betus,totals,Under,-110.0,38.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,bovada,h2h,Army Black Knights,-115.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,bovada,h2h,Navy Midshipmen,-105.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,bovada,spreads,Army Black Knights,-110.0,-1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,bovada,spreads,Navy Midshipmen,-110.0,1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,bovada,totals,Over,-110.0,38.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,bovada,totals,Under,-110.0,38.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,mybookieag,h2h,Army Black Knights,-114.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,mybookieag,h2h,Navy Midshipmen,-107.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,mybookieag,spreads,Army Black Knights,-110.0,-1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,mybookieag,spreads,Navy Midshipmen,-110.0,1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,mybookieag,totals,Over,-110.0,38.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-06T21:13:16Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,mybookieag,totals,Under,-110.0,38.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,h2h,Army Black Knights,-102.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,h2h,Navy Midshipmen,-118.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,spreads,Army Black Knights,-108.0,1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,spreads,Navy Midshipmen,-112.0,-1.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,totals,Over,-102.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,totals,Under,-118.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,h2h,Army Black Knights,100.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,h2h,Navy Midshipmen,-120.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,spreads,Army Black Knights,-116.0,2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,spreads,Navy Midshipmen,-104.0,-2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,totals,Over,-106.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,totals,Under,-114.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,h2h,Army Black Knights,-109.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,h2h,Navy Midshipmen,-113.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,spreads,Army Black Knights,-105.0,-1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,spreads,Navy Midshipmen,-120.0,1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,totals,Over,100.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,totals,Under,-124.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,h2h,Army Black Knights,100.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,h2h,Navy Midshipmen,-120.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,spreads,Army Black Knights,-110.0,2.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,spreads,Navy Midshipmen,-108.0,-2.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,totals,Over,-105.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,totals,Under,-115.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,lowvig,spreads,Army Black Knights,-106.0,2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,lowvig,spreads,Navy Midshipmen,-106.0,-2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,lowvig,totals,Over,-103.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,lowvig,totals,Under,-114.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betonlineag,spreads,Army Black Knights,-110.0,2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betonlineag,spreads,Navy Midshipmen,-110.0,-2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betonlineag,totals,Over,-105.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betonlineag,totals,Under,-115.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betus,spreads,Army Black Knights,-110.0,2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betus,spreads,Navy Midshipmen,-110.0,-2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betus,totals,Over,-115.0,37.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betus,totals,Under,-105.0,37.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,bovada,h2h,Army Black Knights,102.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,bovada,h2h,Navy Midshipmen,-122.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,bovada,spreads,Army Black Knights,-108.0,1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,bovada,spreads,Navy Midshipmen,-112.0,-1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,bovada,totals,Over,-105.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,bovada,totals,Under,-115.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,mybookieag,h2h,Army Black Knights,100.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,mybookieag,h2h,Navy Midshipmen,-122.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,mybookieag,spreads,Army Black Knights,-110.0,-1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,mybookieag,spreads,Navy Midshipmen,-110.0,1.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,mybookieag,totals,Over,-110.0,37.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-08T02:54:43Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,mybookieag,totals,Under,-110.0,37.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,h2h,Army Black Knights,124.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,h2h,Navy Midshipmen,-148.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,spreads,Army Black Knights,-115.0,3.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,spreads,Navy Midshipmen,-105.0,-3.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,totals,Over,-120.0,36.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,draftkings,totals,Under,100.0,36.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,h2h,Army Black Knights,116.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,h2h,Navy Midshipmen,-138.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,spreads,Army Black Knights,100.0,2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,spreads,Navy Midshipmen,-120.0,-2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,totals,Over,-120.0,36.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,fanduel,totals,Under,100.0,36.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,h2h,Army Black Knights,120.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,h2h,Navy Midshipmen,-150.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,spreads,Army Black Knights,-115.0,3.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,spreads,Navy Midshipmen,-108.0,-3.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,totals,Over,-108.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betrivers,totals,Under,-115.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,h2h,Army Black Knights,120.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,h2h,Navy Midshipmen,-145.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,spreads,Army Black Knights,-118.0,3.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,spreads,Navy Midshipmen,-102.0,-3.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,totals,Over,-118.0,36.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betmgm,totals,Under,-102.0,36.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,lowvig,h2h,Army Black Knights,130.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,lowvig,h2h,Navy Midshipmen,-150.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,lowvig,spreads,Army Black Knights,-113.0,3.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,lowvig,spreads,Navy Midshipmen,101.0,-3.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,lowvig,totals,Over,-114.0,36.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,lowvig,totals,Under,-103.0,36.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betonlineag,h2h,Army Black Knights,130.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betonlineag,h2h,Navy Midshipmen,-150.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betonlineag,spreads,Army Black Knights,-112.0,3.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betonlineag,spreads,Navy Midshipmen,-108.0,-3.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betonlineag,totals,Over,-115.0,36.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betonlineag,totals,Under,-105.0,36.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betus,h2h,Army Black Knights,129.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betus,h2h,Navy Midshipmen,-150.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betus,spreads,Army Black Knights,-115.0,3.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betus,spreads,Navy Midshipmen,-105.0,-3.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betus,totals,Over,-109.0,37.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,betus,totals,Under,-110.0,37.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,bovada,h2h,Army Black Knights,130.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,bovada,h2h,Navy Midshipmen,-150.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,bovada,spreads,Army Black Knights,-115.0,3.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,bovada,spreads,Navy Midshipmen,-105.0,-3.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,bovada,totals,Over,-110.0,37.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,bovada,totals,Under,-110.0,37.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,mybookieag,h2h,Army Black Knights,121.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,mybookieag,h2h,Navy Midshipmen,-149.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,mybookieag,spreads,Army Black Knights,100.0,2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,mybookieag,spreads,Navy Midshipmen,-120.0,-2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,mybookieag,totals,Over,-110.0,37.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-11T06:31:42Z,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,349,2426,mybookieag,totals,Under,-110.0,37.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,h2h,Army Black Knights,124.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,h2h,Navy Midshipmen,-148.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,spreads,Army Black Knights,-120.0,3.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,spreads,Navy Midshipmen,100.0,-3.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,totals,Over,-118.0,36.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,draftkings,totals,Under,-102.0,36.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,fanduel,h2h,Army Black Knights,126.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,fanduel,h2h,Navy Midshipmen,-150.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,fanduel,spreads,Army Black Knights,100.0,2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,fanduel,spreads,Navy Midshipmen,-120.0,-2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,fanduel,totals,Over,100.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,fanduel,totals,Under,-120.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,betrivers,h2h,Army Black Knights,123.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,betrivers,h2h,Navy Midshipmen,-152.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,betrivers,spreads,Army Black Knights,-110.0,3.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,betrivers,spreads,Navy Midshipmen,-112.0,-3.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,betrivers,totals,Over,-122.0,36.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,betrivers,totals,Under,-103.0,36.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,betmgm,h2h,Army Black Knights,120.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,betmgm,h2h,Navy Midshipmen,-145.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,betmgm,spreads,Army Black Knights,-105.0,2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,betmgm,spreads,Navy Midshipmen,-115.0,-2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,betmgm,totals,Over,-102.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,betmgm,totals,Under,-118.0,37.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,lowvig,h2h,Army Black Knights,132.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,lowvig,h2h,Navy Midshipmen,-152.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,lowvig,spreads,Army Black Knights,-101.0,2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,lowvig,spreads,Navy Midshipmen,-111.0,-2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,lowvig,totals,Over,-124.0,36.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,lowvig,totals,Under,106.0,36.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,betonlineag,h2h,Army Black Knights,132.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,betonlineag,h2h,Navy Midshipmen,-152.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,betonlineag,spreads,Army Black Knights,-105.0,2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,betonlineag,spreads,Navy Midshipmen,-115.0,-2.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,betonlineag,totals,Over,-125.0,36.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,betonlineag,totals,Under,105.0,36.5
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,betus,h2h,Army Black Knights,131.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,betus,h2h,Navy Midshipmen,-152.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,betus,spreads,Army Black Knights,-120.0,3.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,betus,spreads,Navy Midshipmen,100.0,-3.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,betus,totals,Over,-110.0,37.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,betus,totals,Under,-110.0,37.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,bovada,h2h,Army Black Knights,127.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,bovada,h2h,Navy Midshipmen,-147.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,bovada,spreads,Army Black Knights,-117.0,3.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,bovada,spreads,Navy Midshipmen,-103.0,-3.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,bovada,totals,Over,-108.0,37.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,bovada,totals,Under,-112.0,37.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,mybookieag,h2h,Army Black Knights,124.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,mybookieag,h2h,Navy Midshipmen,-153.0,
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,mybookieag,spreads,Army Black Knights,-110.0,3.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,mybookieag,spreads,Navy Midshipmen,-110.0,-3.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,mybookieag,totals,Over,-110.0,37.0
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy Midshipmen,Army Black Knights,2426,349,mybookieag,totals,Under,-110.0,37.0
