@@ -195,13 +195,13 @@
 
   <div id="tab-upcoming" class="tab-panel">
     <div class="filter-row">
-      <label>Team <select id="team-filter"><option value="">All Teams</option><option value="Alabama">Alabama</option><option value="App State">App State</option><option value="Arizona State">Arizona State</option><option value="BYU">BYU</option><option value="Boise State">Boise State</option><option value="Cincinnati">Cincinnati</option><option value="Delaware">Delaware</option><option value="Florida Atlantic">Florida Atlantic</option><option value="Georgia Southern">Georgia Southern</option><option value="Indiana">Indiana</option><option value="Iowa">Iowa</option><option value="Jacksonville State">Jacksonville State</option><option value="Louisiana">Louisiana</option><option value="Miami">Miami</option><option value="Miami (OH)">Miami (OH)</option><option value="Middle Tennessee">Middle Tennessee</option><option value="Tennessee">Tennessee</option><option value="Texas">Texas</option><option value="Texas State">Texas State</option><option value="Texas Tech">Texas Tech</option><option value="Toledo">Toledo</option><option value="UConn">UConn</option><option value="Washington">Washington</option><option value="Western Michigan">Western Michigan</option></select></label>
-      <label>Conference <select id="conf-filter"><option value="">All Conferences</option><option value="ACC">ACC</option><option value="American Athletic">American Athletic</option><option value="Big 12">Big 12</option><option value="Big Ten">Big Ten</option><option value="Conference USA">Conference USA</option><option value="FBS Independents">FBS Independents</option><option value="Mid-American">Mid-American</option><option value="Pac-12">Pac-12</option><option value="SEC">SEC</option><option value="Sun Belt">Sun Belt</option></select></label>
+      <label>Team <select id="team-filter"><option value="">All Teams</option><option value="Air Force">Air Force</option><option value="Alabama">Alabama</option><option value="App State">App State</option><option value="Arizona State">Arizona State</option><option value="BYU">BYU</option><option value="Boise State">Boise State</option><option value="Cincinnati">Cincinnati</option><option value="Delaware">Delaware</option><option value="Florida Atlantic">Florida Atlantic</option><option value="Georgia Southern">Georgia Southern</option><option value="Indiana">Indiana</option><option value="Iowa">Iowa</option><option value="Jacksonville State">Jacksonville State</option><option value="Liberty">Liberty</option><option value="Louisiana">Louisiana</option><option value="Miami">Miami</option><option value="Miami (OH)">Miami (OH)</option><option value="Middle Tennessee">Middle Tennessee</option><option value="New Mexico">New Mexico</option><option value="Oregon State">Oregon State</option><option value="Stanford">Stanford</option><option value="Tennessee">Tennessee</option><option value="Texas">Texas</option><option value="Texas State">Texas State</option><option value="Texas Tech">Texas Tech</option><option value="Toledo">Toledo</option><option value="Tulane">Tulane</option><option value="UConn">UConn</option><option value="UTSA">UTSA</option><option value="Washington">Washington</option><option value="Western Michigan">Western Michigan</option><option value="Wyoming">Wyoming</option></select></label>
+      <label>Conference <select id="conf-filter"><option value="">All Conferences</option><option value="ACC">ACC</option><option value="American Athletic">American Athletic</option><option value="Big 12">Big 12</option><option value="Big Ten">Big Ten</option><option value="Conference USA">Conference USA</option><option value="FBS Independents">FBS Independents</option><option value="Mid-American">Mid-American</option><option value="Mountain West">Mountain West</option><option value="Pac-12">Pac-12</option><option value="SEC">SEC</option><option value="Sun Belt">Sun Belt</option></select></label>
       <label class="checkbox-label"><input type="checkbox" id="top25-filter"> Top 25 Only</label>
       <span id="filter-count" class="filter-count"></span>
     </div>
     <p id="filter-empty" class="empty" style="display:none">No games match this filter.</p>
-    <div id="upcoming-list"><details class="week-group" open><summary><span class="week-title">2026 Bowls</span><span class="week-record">8 games</span></summary><div class="week-cards">
+    <div id="upcoming-list"><details class="week-group" open><summary><span class="week-title">2026 Bowls</span><span class="week-record">12 games</span></summary><div class="week-cards">
     <div class="card" data-teams="Florida Atlantic|UConn" data-confs="American Athletic|FBS Independents" data-ranked="0">
       <div class="matchup">UConn @ Florida Atlantic</div>
       <div class="kickoff">Fri Dec 18, 11:00 AM EST</div>
@@ -304,6 +304,58 @@
       <div class="tldr">Jacksonville State covers getting 2.75 points on a 2.5-point model edge, but at a 49.9% calibrated cover probability — below the 52.8% break-even on -112 pricing — this grades as no bet, with Jacksonville State's ELO and third-down edges offset by Louisiana's better recent scoring margin and yards-per-play numbers.</div>
       <ul class="bullets"><li>Pre-game ELO gives Jacksonville State a 55% win probability baseline.</li><li>Jacksonville State holds a 33-point ELO edge over Louisiana (1634 vs. 1601).</li><li>Jacksonville State has converted third downs at a higher rate over its last four games (43% vs. 38%).</li><li>Louisiana has outscored opponents by a wider margin over its last four games (9.8 points per game vs. 3.0 for Jacksonville State).</li><li>Louisiana has also produced more yards per play over that stretch (7.0 vs. 5.3).</li></ul>
       <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">61%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">56%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">54%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">53%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">52%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="Air Force|UTSA" data-confs="Mountain West|American Athletic" data-ranked="0">
+      <div class="matchup">UTSA @ Air Force</div>
+      <div class="kickoff">Wed Dec 23, 5:30 PM EST</div>
+      <div class="prediction-line">Model: Air Force by -3.0 (41% win prob) &middot; Market: Air Force by 9.5</div>
+      <div class="pick-line">Moneyline pick: <strong>UTSA</strong> (59% win prob) <span class="tier tier-low">LOW Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>UTSA +9.5 <span class="odds">(-109)</span></strong> <span class="tier tier-high">HIGH Confidence</span></div>
+      
+      <div class="wager-line">Recommended wager: <strong>$17.82</strong> (2.0% of $890.88 paper bankroll, 25% Kelly capped at 2%) &middot; cover probability 60%</div>
+      <div class="tldr">Model projects Air Force to win by only 3 at home against UTSA, a 12.5-point gap from the market's 9.5-point line, rated high confidence with a 60.2% cover probability on UTSA.</div>
+      <ul class="bullets"><li>Pre-game ELO gives Air Force just a 37% win probability in this game, favoring UTSA outright before any further adjustment.</li><li>UTSA has faced the tougher recent schedule, with an average opponent rating of +1.4 compared to Air Force's -8.1.</li><li>Air Force does carry the edge in recent scoring margin over the last four games, 12.5 points per game to UTSA's 7.0.</li><li>Both teams are off a bye week, Air Force with 26 days of rest and UTSA with 17.</li><li>The model's 3-point margin for Air Force against the market's 9.5-point line is a 12.5-point edge, large enough for a high-confidence, 60.2%-cover-probability pick on UTSA.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">35%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">45%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">40%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">43%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">45%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="Oregon State|Stanford" data-confs="Pac-12|ACC" data-ranked="0">
+      <div class="matchup">Stanford @ Oregon State</div>
+      <div class="kickoff">Wed Dec 23, 7:30 PM EST</div>
+      <div class="prediction-line">Model: Oregon State by +5.0 (69% win prob) &middot; Market: Oregon State by 2.2</div>
+      <div class="pick-line">Moneyline pick: <strong>Oregon State</strong> (69% win prob) <span class="tier tier-medium">MEDIUM Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>Oregon State -2.2 <span class="odds">(-110)</span></strong> <span class="tier tier-nobet-breakeven">NO BET</span></div>
+      
+      <div class="wager-line">No bet &middot; cover probability 50% doesn&rsquo;t clear the 52.4% break-even at this price</div>
+      <div class="tldr">Model has Oregon State winning by 5 against a 2.2-point market line, a 2.7-point edge, but a 50.1% cover probability keeps this a no-bet despite the lean.</div>
+      <ul class="bullets"><li>Pre-game ELO gives Oregon State a 60% win probability over Stanford.</li><li>Oregon State outrates Stanford by 13.6 points of opponent-adjusted margin, +9.4 to -4.3.</li><li>Oregon State also has the edge in recent scoring margin over the last four games, 2.2 points per game versus 1.8.</li><li>Both teams are off a bye week, Stanford with 26 days of rest and Oregon State with 25.</li><li>The 2.7-point edge against the market line comes with only a 50.1% calibrated cover probability, under the break-even needed, so the model's sizing recommends no bet.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">68%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">67%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">65%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">66%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">60%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="New Mexico|Liberty" data-confs="Mountain West|Conference USA" data-ranked="1">
+      <div class="matchup">Liberty @ No. 25 New Mexico</div>
+      <div class="kickoff">Wed Dec 23, 9:00 PM EST</div>
+      <div class="prediction-line">Model: New Mexico by -0.9 (54% win prob) &middot; Market: Liberty by 3.0</div>
+      <div class="pick-line">Moneyline pick: <strong>New Mexico</strong> (54% win prob) <span class="tier tier-low">LOW Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>New Mexico +3.0 <span class="odds">(-108)</span></strong> <span class="tier tier-nobet-breakeven">NO BET</span></div>
+      
+      <div class="wager-line">No bet &middot; cover probability 49% doesn&rsquo;t clear the 51.9% break-even at this price</div>
+      <div class="tldr">Model gives New Mexico just a 0.9-point edge over Liberty against the market's +3 line, but a 49.3% calibrated cover probability puts this below break-even, so it's a no-bet.</div>
+      <ul class="bullets"><li>Pre-game ELO is nearly split, giving New Mexico only a 53% win probability.</li><li>Liberty holds the edge over the last four games in both scoring margin (14.0 vs 7.2) and yards per play (7.9 vs 5.5).</li><li>New Mexico's case rests on schedule strength, having faced opponents rated -3.4 on average compared to Liberty's -13.1.</li><li>New Mexico's ELO sits only 20 points above Liberty's, 1708 to 1688.</li><li>The edge against the market line is 2.1 points, but the calibrated cover probability of 49.3% is below break-even at this price, so the model's sizing recommends no bet.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">56%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">50%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">48%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">56%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">48%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="Tulane|Wyoming" data-confs="American Athletic|Mountain West" data-ranked="0">
+      <div class="matchup">Wyoming @ Tulane</div>
+      <div class="kickoff">Thu Dec 24, 2:30 PM EST</div>
+      <div class="prediction-line">Model: Tulane by +1.4 (63% win prob) &middot; Market: Wyoming by 2.5</div>
+      <div class="pick-line">Moneyline pick: <strong>Tulane</strong> (63% win prob) <span class="tier tier-medium">MEDIUM Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>Tulane +2.5 <span class="odds">(-114)</span></strong> <span class="tier tier-nobet-breakeven">NO BET</span></div>
+      
+      <div class="wager-line">No bet &middot; cover probability 51% doesn&rsquo;t clear the 53.3% break-even at this price</div>
+      <div class="tldr">Model favors Tulane by 1.4 against Wyoming's 2.5-point line, a 3.9-point edge rated medium confidence, but a 51.3% cover probability falls below break-even, making this a no-bet.</div>
+      <ul class="bullets"><li>Pre-game ELO is essentially even, giving Tulane just a 50% win probability.</li><li>Over the last four games, Wyoming's scoring margin is -13.2 points per game compared to Tulane's +1.0.</li><li>Wyoming has covered the spread in 80% of its last five games.</li><li>Both teams are off a bye week, each with 26 days of rest.</li><li>The model's edge against the market line is 3.9 points, but the 51.3% cover probability is below the 53.3% break-even needed at this price, so the recommended stake is zero.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">56%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">62%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">64%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">62%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">56%</span></div></details>
       
     </div></div></details><details class="week-group"><summary><span class="week-title">2026 College Football Playoff</span><span class="week-record">4 games</span></summary><div class="week-cards">
     <div class="card" data-teams="BYU|Indiana" data-confs="Big 12|Big Ten" data-ranked="1">
@@ -12189,7 +12241,7 @@
     win probability against any opponent -- that conversion, not the raw rating number, is what actually
     drives the model. Home teams get a flat +65 rating bonus before that calculation, an unvalidated
     placeholder rather than a measured home-field value, same caveat as the confidence tiers above.</p>
-    <p>Generated 2026-12-17 20:07 UTC.</p>
+    <p>Generated 2026-12-18 20:08 UTC.</p>
   </footer>
 </div>
 <script>
