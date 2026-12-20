@@ -195,13 +195,13 @@
 
   <div id="tab-upcoming" class="tab-panel">
     <div class="filter-row">
-      <label>Team <select id="team-filter"><option value="">All Teams</option><option value="Air Force">Air Force</option><option value="App State">App State</option><option value="Arizona State">Arizona State</option><option value="Delaware">Delaware</option><option value="Georgia Southern">Georgia Southern</option><option value="Jacksonville State">Jacksonville State</option><option value="Liberty">Liberty</option><option value="Louisiana">Louisiana</option><option value="Miami (OH)">Miami (OH)</option><option value="Middle Tennessee">Middle Tennessee</option><option value="New Mexico">New Mexico</option><option value="Oregon State">Oregon State</option><option value="San Diego State">San Diego State</option><option value="Stanford">Stanford</option><option value="Texas State">Texas State</option><option value="Toledo">Toledo</option><option value="Tulane">Tulane</option><option value="UNLV">UNLV</option><option value="UTSA">UTSA</option><option value="Washington">Washington</option><option value="Western Michigan">Western Michigan</option><option value="Wyoming">Wyoming</option></select></label>
+      <label>Team <select id="team-filter"><option value="">All Teams</option><option value="Air Force">Air Force</option><option value="App State">App State</option><option value="Arizona State">Arizona State</option><option value="Delaware">Delaware</option><option value="Georgia Southern">Georgia Southern</option><option value="Jacksonville State">Jacksonville State</option><option value="Liberty">Liberty</option><option value="Louisiana">Louisiana</option><option value="Miami (OH)">Miami (OH)</option><option value="Middle Tennessee">Middle Tennessee</option><option value="New Mexico">New Mexico</option><option value="Northwestern">Northwestern</option><option value="Oregon State">Oregon State</option><option value="San Diego State">San Diego State</option><option value="Stanford">Stanford</option><option value="Texas State">Texas State</option><option value="Toledo">Toledo</option><option value="Tulane">Tulane</option><option value="UNLV">UNLV</option><option value="UTSA">UTSA</option><option value="Virginia">Virginia</option><option value="Washington">Washington</option><option value="Western Michigan">Western Michigan</option><option value="Wyoming">Wyoming</option></select></label>
       <label>Conference <select id="conf-filter"><option value="">All Conferences</option><option value="ACC">ACC</option><option value="American Athletic">American Athletic</option><option value="Big 12">Big 12</option><option value="Big Ten">Big Ten</option><option value="Conference USA">Conference USA</option><option value="Mid-American">Mid-American</option><option value="Mountain West">Mountain West</option><option value="Pac-12">Pac-12</option><option value="Sun Belt">Sun Belt</option></select></label>
       <label class="checkbox-label"><input type="checkbox" id="top25-filter"> Top 25 Only</label>
       <span id="filter-count" class="filter-count"></span>
     </div>
     <p id="filter-empty" class="empty" style="display:none">No games match this filter.</p>
-    <div id="upcoming-list"><details class="week-group" open><summary><span class="week-title">2026 Bowls</span><span class="week-record">11 games</span></summary><div class="week-cards">
+    <div id="upcoming-list"><details class="week-group" open><summary><span class="week-title">2026 Bowls</span><span class="week-record">12 games</span></summary><div class="week-cards">
     <div class="card" data-teams="Middle Tennessee|App State" data-confs="Conference USA|Sun Belt" data-ranked="0">
       <div class="matchup">App State @ Middle Tennessee</div>
       <div class="kickoff">Mon Dec 21, 11:00 AM EST</div>
@@ -343,6 +343,19 @@
       <div class="tldr">Model favors UNLV to cover the market's -2.25 line by projecting a 5.8-point margin, but the resulting 51% cover probability falls just below the 52.4% break-even, making this a no-bet pick built mainly on UNLV's 5.0-point scoring-margin edge over its last four games and a 26-day bye.</div>
       <ul class="bullets"><li>Pre-game ELO rates UNLV a 66% favorite to win outright, before accounting for the spread.</li><li>San Diego State's schedule has rated tougher this season (average opponent rating +5.1) than UNLV's (-4.9).</li><li>UNLV has outscored opponents by 5.0 points per game over its last four, versus San Diego State's 0.5-point margin.</li><li>UNLV is off a 26-day bye, while San Diego State has covered the spread in 4 of its last 5 games (80%) -- a trend working against the lean.</li><li>The calibrated cover probability lands at 51%, just below the 52.4% break-even at -110, so the sizing model flags this as a no-bet.</li></ul>
       <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">64%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">72%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">66%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">65%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">65%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="Northwestern|Virginia" data-confs="Big Ten|ACC" data-ranked="0">
+      <div class="matchup">Virginia @ Northwestern</div>
+      <div class="kickoff">Sat Dec 26, 12:00 PM EST</div>
+      <div class="prediction-line">Model: Northwestern by -0.8 (56% win prob) &middot; Market: Northwestern by 2.5</div>
+      <div class="pick-line">Moneyline pick: <strong>Northwestern</strong> (56% win prob) <span class="tier tier-low">LOW Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>Virginia +2.5 <span class="odds">(-110)</span></strong> <span class="tier tier-nobet-breakeven">NO BET</span></div>
+      
+      <div class="wager-line">No bet &middot; cover probability 51% doesn&rsquo;t clear the 52.4% break-even at this price</div>
+      <div class="tldr">Virginia +2.5 carries a 3.3-point model edge over the market line, but calibrated cover probability is only 51%, below the 52.4% break-even at -110, so this grades as no bet despite a medium confidence tier on points alone.</div>
+      <ul class="bullets"><li>Pre-game ELO has this essentially even, giving Northwestern just a 49% win probability before the market line is applied.</li><li>Virginia's scoring margin over its last four games is +6.5, against Northwestern's -3.0 — the biggest single factor behind the model's lean toward the Cavaliers.</li><li>Northwestern still rates ahead once schedule strength is factored in, holding a 9.8-point edge in opponent-adjusted margin (+18.6 vs +8.8), a factor pulling against the Virginia side.</li><li>Virginia enters off a 28-day bye, the extra rest working in its favor.</li><li>Virginia also holds the recent efficiency edge, 6.1 yards per play over its last four games against Northwestern's 5.1.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">59%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">54%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">53%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">54%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">49%</span></div></details>
       
     </div></div></details></div>
   </div>
@@ -12254,7 +12267,7 @@
     win probability against any opponent -- that conversion, not the raw rating number, is what actually
     drives the model. Home teams get a flat +65 rating bonus before that calculation, an unvalidated
     placeholder rather than a measured home-field value, same caveat as the confidence tiers above.</p>
-    <p>Generated 2026-12-20 06:10 UTC.</p>
+    <p>Generated 2026-12-20 18:06 UTC.</p>
   </footer>
 </div>
 <script>
