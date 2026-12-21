@@ -196519,3 +196519,697 @@ ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T06:29:14Z,2026-12-12T20:00:00Z,Navy 
 9f52fe1752290861f138520867512ec2,2026-12-15T10:44:47Z,2026-12-17T00:30:00Z,South Alabama Jaguars,Fresno State Bulldogs,6,278,betmgm,spreads,South Alabama Jaguars,-108.0,4.0
 9f52fe1752290861f138520867512ec2,2026-12-15T10:44:47Z,2026-12-17T00:30:00Z,South Alabama Jaguars,Fresno State Bulldogs,6,278,betmgm,totals,Over,-110.0,55.5
 9f52fe1752290861f138520867512ec2,2026-12-15T10:44:47Z,2026-12-17T00:30:00Z,South Alabama Jaguars,Fresno State Bulldogs,6,278,betmgm,totals,Under,-108.0,55.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-06T21:13:16Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,h2h,Alabama Crimson Tide,-670.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-06T21:13:16Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,h2h,Cincinnati Bearcats,490.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-06T21:13:16Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,spreads,Alabama Crimson Tide,-110.0,-16.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-06T21:13:16Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,spreads,Cincinnati Bearcats,-110.0,16.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-06T21:13:16Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,totals,Over,-105.0,55.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-06T21:13:16Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,totals,Under,-115.0,55.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,h2h,Florida Atlantic Owls,125.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,h2h,UConn Huskies,-150.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,spreads,Florida Atlantic Owls,-115.0,3.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,spreads,UConn Huskies,-105.0,-3.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,totals,Over,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,totals,Under,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,spreads,Florida Atlantic Owls,-101.0,3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,spreads,UConn Huskies,-111.0,-3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,totals,Over,-114.0,65.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,totals,Under,-103.0,65.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,spreads,Florida Atlantic Owls,-105.0,3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,spreads,UConn Huskies,-115.0,-3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,totals,Over,-115.0,65.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,totals,Under,-105.0,65.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,h2h,Florida Atlantic Owls,120.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,h2h,UConn Huskies,-150.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,spreads,Florida Atlantic Owls,-129.0,3.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,spreads,UConn Huskies,104.0,-3.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,totals,Over,-115.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,totals,Under,-108.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,spreads,Florida Atlantic Owls,-105.0,3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,spreads,UConn Huskies,-115.0,-3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,totals,Over,-115.0,65.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,totals,Under,-105.0,65.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,h2h,Florida Atlantic Owls,132.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,h2h,UConn Huskies,-155.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,spreads,Florida Atlantic Owls,-115.0,3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,spreads,UConn Huskies,-105.0,-3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,totals,Over,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,totals,Under,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,h2h,Florida Atlantic Owls,124.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,h2h,UConn Huskies,-148.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,spreads,Florida Atlantic Owls,-112.0,3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,spreads,UConn Huskies,-108.0,-3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,totals,Over,-108.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-08T02:54:43Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,totals,Under,-112.0,65.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,h2h,Alabama Crimson Tide,-500.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,h2h,Cincinnati Bearcats,385.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,spreads,Alabama Crimson Tide,-110.0,-13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,spreads,Cincinnati Bearcats,-110.0,13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,totals,Over,-115.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,totals,Under,-105.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,spreads,Alabama Crimson Tide,-111.0,-13.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,spreads,Cincinnati Bearcats,-101.0,13.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,totals,Over,-108.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,totals,Under,-108.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,spreads,Alabama Crimson Tide,-115.0,-13.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,spreads,Cincinnati Bearcats,-105.0,13.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,h2h,Alabama Crimson Tide,-455.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,h2h,Cincinnati Bearcats,335.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,spreads,Alabama Crimson Tide,-110.0,-11.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,spreads,Cincinnati Bearcats,-113.0,11.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,totals,Over,-120.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,totals,Under,-105.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,spreads,Alabama Crimson Tide,-115.0,-13.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,spreads,Cincinnati Bearcats,-105.0,13.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,h2h,Alabama Crimson Tide,-520.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,h2h,Cincinnati Bearcats,390.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,spreads,Alabama Crimson Tide,-115.0,-12.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,spreads,Cincinnati Bearcats,-105.0,12.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-08T02:54:43Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,totals,Under,-110.0,54.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,h2h,Florida Atlantic Owls,126.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,h2h,UConn Huskies,-150.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,spreads,Florida Atlantic Owls,102.0,2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,spreads,UConn Huskies,-122.0,-2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,totals,Over,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,totals,Under,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,spreads,Florida Atlantic Owls,-116.0,3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,spreads,UConn Huskies,104.0,-3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,totals,Over,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,totals,Under,-106.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,spreads,Florida Atlantic Owls,-120.0,3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,spreads,UConn Huskies,100.0,-3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,totals,Over,-112.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,totals,Under,-108.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,h2h,Florida Atlantic Owls,120.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,h2h,UConn Huskies,-150.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,spreads,Florida Atlantic Owls,-114.0,3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,spreads,UConn Huskies,-109.0,-3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,totals,Over,-114.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,totals,Under,-109.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,h2h,Florida Atlantic Owls,129.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,h2h,UConn Huskies,-150.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,spreads,Florida Atlantic Owls,-120.0,3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,spreads,UConn Huskies,100.0,-3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,totals,Over,-112.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,totals,Under,-108.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,h2h,Florida Atlantic Owls,132.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,h2h,UConn Huskies,-155.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,spreads,Florida Atlantic Owls,-115.0,3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,spreads,UConn Huskies,-105.0,-3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,totals,Over,-115.0,65.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,totals,Under,-105.0,65.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,h2h,Florida Atlantic Owls,130.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,h2h,UConn Huskies,-155.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,spreads,Florida Atlantic Owls,-115.0,3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,spreads,UConn Huskies,-105.0,-3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,totals,Over,-108.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,totals,Under,-112.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,h2h,Florida Atlantic Owls,130.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,h2h,UConn Huskies,-155.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,spreads,Florida Atlantic Owls,-112.0,3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,spreads,UConn Huskies,-105.0,-3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,totals,Over,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-11T06:31:42Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,totals,Under,-108.0,65.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,h2h,Alabama Crimson Tide,-550.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,h2h,Cincinnati Bearcats,420.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,spreads,Alabama Crimson Tide,-110.0,-13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,spreads,Cincinnati Bearcats,-110.0,13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,spreads,Alabama Crimson Tide,-108.0,-13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,spreads,Cincinnati Bearcats,-104.0,13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,totals,Over,-108.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,totals,Under,-108.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,spreads,Alabama Crimson Tide,-112.0,-13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,spreads,Cincinnati Bearcats,-108.0,13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,h2h,Alabama Crimson Tide,-560.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,h2h,Cincinnati Bearcats,380.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,spreads,Alabama Crimson Tide,-110.0,-13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,spreads,Cincinnati Bearcats,-113.0,13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,totals,Over,-113.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,h2h,Alabama Crimson Tide,-500.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,h2h,Cincinnati Bearcats,390.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,spreads,Alabama Crimson Tide,-112.0,-13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,spreads,Cincinnati Bearcats,-108.0,13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,h2h,Alabama Crimson Tide,-520.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,h2h,Cincinnati Bearcats,390.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,spreads,Alabama Crimson Tide,-110.0,-13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,spreads,Cincinnati Bearcats,-110.0,13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,h2h,Alabama Crimson Tide,-550.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,h2h,Cincinnati Bearcats,410.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,spreads,Alabama Crimson Tide,-115.0,-13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,spreads,Cincinnati Bearcats,-105.0,13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,h2h,Alabama Crimson Tide,-525.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,h2h,Cincinnati Bearcats,400.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,spreads,Alabama Crimson Tide,-110.0,-13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,spreads,Cincinnati Bearcats,-108.0,13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-11T06:31:42Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,totals,Under,-110.0,54.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,h2h,Florida Atlantic Owls,126.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,h2h,UConn Huskies,-150.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,spreads,Florida Atlantic Owls,102.0,2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,spreads,UConn Huskies,-122.0,-2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,totals,Over,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,totals,Under,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,spreads,Florida Atlantic Owls,-116.0,3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,spreads,UConn Huskies,104.0,-3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,totals,Over,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,totals,Under,-106.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,spreads,Florida Atlantic Owls,-120.0,3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,spreads,UConn Huskies,100.0,-3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,totals,Over,-112.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,totals,Under,-108.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,h2h,Florida Atlantic Owls,120.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,h2h,UConn Huskies,-150.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,spreads,Florida Atlantic Owls,-114.0,3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,spreads,UConn Huskies,-109.0,-3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,totals,Over,-114.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,totals,Under,-109.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,h2h,Florida Atlantic Owls,129.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,h2h,UConn Huskies,-150.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,spreads,Florida Atlantic Owls,-120.0,3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,spreads,UConn Huskies,100.0,-3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,totals,Over,-112.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,totals,Under,-108.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,h2h,Florida Atlantic Owls,132.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,h2h,UConn Huskies,-155.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,spreads,Florida Atlantic Owls,-115.0,3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,spreads,UConn Huskies,-105.0,-3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,totals,Over,-108.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,totals,Under,-112.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,h2h,Florida Atlantic Owls,130.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,h2h,UConn Huskies,-155.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,spreads,Florida Atlantic Owls,-115.0,3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,spreads,UConn Huskies,-105.0,-3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,totals,Over,-108.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,totals,Under,-112.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,h2h,Florida Atlantic Owls,125.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,h2h,UConn Huskies,-150.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,spreads,Florida Atlantic Owls,-115.0,3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,spreads,UConn Huskies,-105.0,-3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,totals,Over,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-12T06:29:14Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,totals,Under,-108.0,65.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,h2h,Alabama Crimson Tide,-500.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,h2h,Cincinnati Bearcats,385.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,spreads,Alabama Crimson Tide,-114.0,-12.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,spreads,Cincinnati Bearcats,-106.0,12.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,spreads,Alabama Crimson Tide,-109.0,-13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,spreads,Cincinnati Bearcats,-103.0,13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,totals,Over,-108.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,totals,Under,-108.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,spreads,Alabama Crimson Tide,-113.0,-13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,spreads,Cincinnati Bearcats,-107.0,13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,h2h,Alabama Crimson Tide,-560.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,h2h,Cincinnati Bearcats,380.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,spreads,Alabama Crimson Tide,-110.0,-13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,spreads,Cincinnati Bearcats,-113.0,13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,totals,Over,-113.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,h2h,Alabama Crimson Tide,-500.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,h2h,Cincinnati Bearcats,390.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,spreads,Alabama Crimson Tide,-113.0,-13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,spreads,Cincinnati Bearcats,-107.0,13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,h2h,Alabama Crimson Tide,-550.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,h2h,Cincinnati Bearcats,410.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,spreads,Alabama Crimson Tide,-115.0,-13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,spreads,Cincinnati Bearcats,-105.0,13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,h2h,Alabama Crimson Tide,-550.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,h2h,Cincinnati Bearcats,410.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,spreads,Alabama Crimson Tide,-115.0,-13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,spreads,Cincinnati Bearcats,-105.0,13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,h2h,Alabama Crimson Tide,-525.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,h2h,Cincinnati Bearcats,400.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,spreads,Alabama Crimson Tide,-110.0,-13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,spreads,Cincinnati Bearcats,-108.0,13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-12T06:29:14Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,totals,Under,-110.0,54.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,h2h,Florida Atlantic Owls,126.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,h2h,UConn Huskies,-150.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,spreads,Florida Atlantic Owls,102.0,2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,spreads,UConn Huskies,-122.0,-2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,totals,Over,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,totals,Under,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,h2h,Florida Atlantic Owls,130.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,h2h,UConn Huskies,-150.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,spreads,Florida Atlantic Owls,-116.0,3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,spreads,UConn Huskies,104.0,-3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,totals,Over,-108.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,totals,Under,-108.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,h2h,Florida Atlantic Owls,130.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,h2h,UConn Huskies,-150.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,spreads,Florida Atlantic Owls,-120.0,3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,spreads,UConn Huskies,100.0,-3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,totals,Over,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,totals,Under,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,h2h,Florida Atlantic Owls,120.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,h2h,UConn Huskies,-150.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,spreads,Florida Atlantic Owls,-114.0,3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,spreads,UConn Huskies,-109.0,-3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,totals,Over,-114.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,totals,Under,-109.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,h2h,Florida Atlantic Owls,129.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,h2h,UConn Huskies,-150.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,spreads,Florida Atlantic Owls,-120.0,3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,spreads,UConn Huskies,100.0,-3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,totals,Over,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,totals,Under,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,h2h,Florida Atlantic Owls,117.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,h2h,UConn Huskies,-137.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,spreads,Florida Atlantic Owls,-110.0,2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,spreads,UConn Huskies,-110.0,-2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,totals,Over,-108.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,totals,Under,-112.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,h2h,Florida Atlantic Owls,124.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,h2h,UConn Huskies,-148.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,spreads,Florida Atlantic Owls,-118.0,3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,spreads,UConn Huskies,-102.0,-3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,totals,Over,-108.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,totals,Under,-112.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,h2h,Florida Atlantic Owls,125.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,h2h,UConn Huskies,-145.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,spreads,Florida Atlantic Owls,-102.0,2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,spreads,UConn Huskies,-115.0,-2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,totals,Over,-108.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-13T05:10:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,totals,Under,-110.0,65.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,h2h,Alabama Crimson Tide,-600.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,h2h,Cincinnati Bearcats,450.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,spreads,Alabama Crimson Tide,-120.0,-13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,spreads,Cincinnati Bearcats,100.0,13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,h2h,Alabama Crimson Tide,-500.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,h2h,Cincinnati Bearcats,383.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,spreads,Alabama Crimson Tide,-109.0,-13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,spreads,Cincinnati Bearcats,-103.0,13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,totals,Over,-108.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,totals,Under,-108.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,h2h,Alabama Crimson Tide,-500.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,h2h,Cincinnati Bearcats,383.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,spreads,Alabama Crimson Tide,-113.0,-13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,spreads,Cincinnati Bearcats,-107.0,13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,h2h,Alabama Crimson Tide,-560.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,h2h,Cincinnati Bearcats,380.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,spreads,Alabama Crimson Tide,-110.0,-13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,spreads,Cincinnati Bearcats,-113.0,13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,totals,Over,-113.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,h2h,Alabama Crimson Tide,-500.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,h2h,Cincinnati Bearcats,390.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,spreads,Alabama Crimson Tide,-113.0,-13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,spreads,Cincinnati Bearcats,-107.0,13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,h2h,Alabama Crimson Tide,-550.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,h2h,Cincinnati Bearcats,410.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,spreads,Alabama Crimson Tide,-115.0,-13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,spreads,Cincinnati Bearcats,-105.0,13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,h2h,Alabama Crimson Tide,-575.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,h2h,Cincinnati Bearcats,425.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,spreads,Alabama Crimson Tide,-110.0,-14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,spreads,Cincinnati Bearcats,-110.0,14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,h2h,Alabama Crimson Tide,-525.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,h2h,Cincinnati Bearcats,400.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,spreads,Alabama Crimson Tide,-108.0,-14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,spreads,Cincinnati Bearcats,-110.0,14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-13T05:10:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,totals,Under,-110.0,54.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,h2h,Florida Atlantic Owls,126.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,h2h,UConn Huskies,-150.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,spreads,Florida Atlantic Owls,102.0,2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,spreads,UConn Huskies,-122.0,-2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,totals,Over,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,totals,Under,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,h2h,Florida Atlantic Owls,120.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,h2h,UConn Huskies,-140.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,spreads,Florida Atlantic Owls,-106.0,2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,spreads,UConn Huskies,-106.0,-2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,totals,Over,-108.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,totals,Under,-108.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,h2h,Florida Atlantic Owls,120.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,h2h,UConn Huskies,-140.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,spreads,Florida Atlantic Owls,-110.0,2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,spreads,UConn Huskies,-110.0,-2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,totals,Over,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,totals,Under,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,h2h,Florida Atlantic Owls,120.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,h2h,UConn Huskies,-150.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,spreads,Florida Atlantic Owls,-114.0,3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,spreads,UConn Huskies,-109.0,-3.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,totals,Over,-114.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,totals,Under,-109.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,h2h,Florida Atlantic Owls,115.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,h2h,UConn Huskies,-135.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,spreads,Florida Atlantic Owls,-110.0,2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,spreads,UConn Huskies,-110.0,-2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,totals,Over,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,totals,Under,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,h2h,Florida Atlantic Owls,115.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,h2h,UConn Huskies,-135.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,spreads,Florida Atlantic Owls,-112.0,2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,spreads,UConn Huskies,-108.0,-2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,totals,Over,-108.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,totals,Under,-112.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,h2h,Florida Atlantic Owls,120.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,h2h,UConn Huskies,-142.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,spreads,Florida Atlantic Owls,-108.0,2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,spreads,UConn Huskies,-112.0,-2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,totals,Over,-108.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,totals,Under,-112.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,h2h,Florida Atlantic Owls,120.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,h2h,UConn Huskies,-145.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,spreads,Florida Atlantic Owls,-108.0,2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,spreads,UConn Huskies,-112.0,-2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,totals,Over,-108.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-14T04:20:23Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,totals,Under,-110.0,65.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,h2h,Alabama Crimson Tide,-600.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,h2h,Cincinnati Bearcats,450.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,spreads,Alabama Crimson Tide,-120.0,-13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,spreads,Cincinnati Bearcats,100.0,13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,h2h,Alabama Crimson Tide,-550.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,h2h,Cincinnati Bearcats,415.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,spreads,Alabama Crimson Tide,-106.0,-14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,spreads,Cincinnati Bearcats,-106.0,14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,totals,Over,-108.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,totals,Under,-108.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,h2h,Alabama Crimson Tide,-550.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,h2h,Cincinnati Bearcats,415.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,spreads,Alabama Crimson Tide,-110.0,-14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,spreads,Cincinnati Bearcats,-110.0,14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,h2h,Alabama Crimson Tide,-560.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,h2h,Cincinnati Bearcats,380.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,spreads,Alabama Crimson Tide,-110.0,-13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,spreads,Cincinnati Bearcats,-113.0,13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,totals,Over,-113.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,h2h,Alabama Crimson Tide,-500.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,h2h,Cincinnati Bearcats,390.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,spreads,Alabama Crimson Tide,-110.0,-14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,spreads,Cincinnati Bearcats,-110.0,14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,h2h,Alabama Crimson Tide,-550.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,h2h,Cincinnati Bearcats,410.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,spreads,Alabama Crimson Tide,-108.0,-14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,spreads,Cincinnati Bearcats,-112.0,14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,h2h,Alabama Crimson Tide,-575.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,h2h,Cincinnati Bearcats,425.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,spreads,Alabama Crimson Tide,-112.0,-14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,spreads,Cincinnati Bearcats,-108.0,14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,h2h,Alabama Crimson Tide,-550.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,h2h,Cincinnati Bearcats,425.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,spreads,Alabama Crimson Tide,-108.0,-14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,spreads,Cincinnati Bearcats,-110.0,14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-14T04:20:23Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,totals,Under,-110.0,54.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,h2h,Florida Atlantic Owls,116.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,h2h,UConn Huskies,-140.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,spreads,Florida Atlantic Owls,-110.0,2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,spreads,UConn Huskies,-110.0,-2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,totals,Over,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,totals,Under,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,h2h,Florida Atlantic Owls,115.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,h2h,UConn Huskies,-135.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,spreads,Florida Atlantic Owls,-106.0,2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,spreads,UConn Huskies,-106.0,-2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,totals,Over,-108.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,totals,Under,-108.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,h2h,Florida Atlantic Owls,115.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,h2h,UConn Huskies,-135.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,spreads,Florida Atlantic Owls,-110.0,2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,spreads,UConn Huskies,-110.0,-2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,totals,Over,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,totals,Under,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,h2h,Florida Atlantic Owls,114.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,h2h,UConn Huskies,-141.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,spreads,Florida Atlantic Owls,-106.0,2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,spreads,UConn Huskies,-118.0,-2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,totals,Over,-118.0,64.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,totals,Under,-106.0,64.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,h2h,Florida Atlantic Owls,110.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,h2h,UConn Huskies,-130.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,spreads,Florida Atlantic Owls,-110.0,2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,spreads,UConn Huskies,-110.0,-2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,totals,Over,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,totals,Under,-110.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,h2h,Florida Atlantic Owls,115.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,h2h,UConn Huskies,-135.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,spreads,Florida Atlantic Owls,-108.0,2.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,spreads,UConn Huskies,-112.0,-2.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,totals,Over,-108.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,totals,Under,-112.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,h2h,Florida Atlantic Owls,110.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,h2h,UConn Huskies,-130.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,spreads,Florida Atlantic Owls,-112.0,2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,spreads,UConn Huskies,-108.0,-2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,totals,Over,-108.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,totals,Under,-112.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,h2h,Florida Atlantic Owls,110.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,h2h,UConn Huskies,-130.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,spreads,Florida Atlantic Owls,-112.0,2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,spreads,UConn Huskies,-105.0,-2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,totals,Over,-108.0,65.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-15T10:44:47Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,totals,Under,-110.0,65.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,h2h,Alabama Crimson Tide,-630.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,h2h,Cincinnati Bearcats,450.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,spreads,Alabama Crimson Tide,-120.0,-13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,spreads,Cincinnati Bearcats,100.0,13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,h2h,Alabama Crimson Tide,-560.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,h2h,Cincinnati Bearcats,421.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,spreads,Alabama Crimson Tide,-106.0,-14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,spreads,Cincinnati Bearcats,-106.0,14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,totals,Over,-108.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,totals,Under,-108.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,h2h,Alabama Crimson Tide,-560.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,h2h,Cincinnati Bearcats,421.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,spreads,Alabama Crimson Tide,-110.0,-14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,spreads,Cincinnati Bearcats,-110.0,14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,h2h,Alabama Crimson Tide,-560.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,h2h,Cincinnati Bearcats,390.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,spreads,Alabama Crimson Tide,-114.0,-13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,spreads,Cincinnati Bearcats,-109.0,13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,totals,Over,-115.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,totals,Under,-108.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,h2h,Alabama Crimson Tide,-510.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,h2h,Cincinnati Bearcats,395.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,spreads,Alabama Crimson Tide,-110.0,-14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,spreads,Cincinnati Bearcats,-110.0,14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,h2h,Alabama Crimson Tide,-550.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,h2h,Cincinnati Bearcats,410.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,spreads,Alabama Crimson Tide,-110.0,-14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,spreads,Cincinnati Bearcats,-110.0,14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,h2h,Alabama Crimson Tide,-575.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,h2h,Cincinnati Bearcats,425.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,spreads,Alabama Crimson Tide,-110.0,-14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,spreads,Cincinnati Bearcats,-110.0,14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,h2h,Alabama Crimson Tide,-550.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,h2h,Cincinnati Bearcats,425.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,spreads,Alabama Crimson Tide,-108.0,-14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,spreads,Cincinnati Bearcats,-110.0,14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-15T10:44:47Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,totals,Under,-110.0,54.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,h2h,Florida Atlantic Owls,106.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,h2h,UConn Huskies,-128.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,spreads,Florida Atlantic Owls,-110.0,2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,spreads,UConn Huskies,-110.0,-2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,totals,Over,-110.0,68.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,totals,Under,-110.0,68.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,h2h,Florida Atlantic Owls,107.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,h2h,UConn Huskies,-127.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,spreads,Florida Atlantic Owls,-106.0,2.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,spreads,UConn Huskies,-106.0,-2.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,totals,Over,-108.0,68.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,lowvig,totals,Under,-108.0,68.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,h2h,Florida Atlantic Owls,107.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,h2h,UConn Huskies,-127.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,spreads,Florida Atlantic Owls,-110.0,2.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,spreads,UConn Huskies,-110.0,-2.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,totals,Over,-110.0,68.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betonlineag,totals,Under,-110.0,68.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,h2h,Florida Atlantic Owls,102.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,h2h,UConn Huskies,-127.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,spreads,Florida Atlantic Owls,-109.0,2.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,spreads,UConn Huskies,-113.0,-2.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,totals,Over,-114.0,68.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betrivers,totals,Under,-109.0,68.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,h2h,Florida Atlantic Owls,110.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,h2h,UConn Huskies,-130.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,spreads,Florida Atlantic Owls,-110.0,2.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,spreads,UConn Huskies,-110.0,-2.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,totals,Over,-110.0,68.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betus,totals,Under,-110.0,68.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,h2h,Florida Atlantic Owls,107.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,h2h,UConn Huskies,-127.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,spreads,Florida Atlantic Owls,-110.0,2.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,spreads,UConn Huskies,-110.0,-2.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,totals,Over,-110.0,68.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,totals,Under,-110.0,68.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,h2h,Florida Atlantic Owls,110.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,h2h,UConn Huskies,-130.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,spreads,Florida Atlantic Owls,-112.0,2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,spreads,UConn Huskies,-108.0,-2.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,totals,Over,-108.0,68.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,totals,Under,-112.0,68.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,h2h,Florida Atlantic Owls,105.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,h2h,UConn Huskies,-125.0,
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,spreads,Florida Atlantic Owls,-108.0,2.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,spreads,UConn Huskies,-110.0,-2.0
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,totals,Over,-110.0,68.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-17T18:19:17Z,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,totals,Under,-110.0,68.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,h2h,Alabama Crimson Tide,-800.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,h2h,Cincinnati Bearcats,540.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,spreads,Alabama Crimson Tide,-110.0,-16.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,spreads,Cincinnati Bearcats,-110.0,16.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,totals,Over,-115.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,totals,Under,-105.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,h2h,Alabama Crimson Tide,-650.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,h2h,Cincinnati Bearcats,476.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,spreads,Alabama Crimson Tide,-106.0,-16.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,spreads,Cincinnati Bearcats,-106.0,16.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,totals,Over,-114.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,totals,Under,-103.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,h2h,Alabama Crimson Tide,-650.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,h2h,Cincinnati Bearcats,476.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,spreads,Alabama Crimson Tide,-110.0,-16.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,spreads,Cincinnati Bearcats,-110.0,16.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,totals,Over,-115.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,totals,Under,-105.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,h2h,Alabama Crimson Tide,-910.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,h2h,Cincinnati Bearcats,550.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,spreads,Alabama Crimson Tide,-118.0,-17.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,spreads,Cincinnati Bearcats,-118.0,17.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,totals,Over,-117.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,totals,Under,-107.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,h2h,Alabama Crimson Tide,-630.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,h2h,Cincinnati Bearcats,465.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,spreads,Alabama Crimson Tide,-110.0,-16.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,spreads,Cincinnati Bearcats,-110.0,16.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,totals,Over,-115.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,totals,Under,-105.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,h2h,Alabama Crimson Tide,-675.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,h2h,Cincinnati Bearcats,490.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,spreads,Alabama Crimson Tide,-108.0,-16.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,spreads,Cincinnati Bearcats,-112.0,16.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,totals,Over,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,totals,Under,-110.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,h2h,Alabama Crimson Tide,-650.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,h2h,Cincinnati Bearcats,475.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,spreads,Alabama Crimson Tide,-115.0,-15.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,spreads,Cincinnati Bearcats,-105.0,15.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,totals,Over,-112.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,totals,Under,-108.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,h2h,Alabama Crimson Tide,-650.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,h2h,Cincinnati Bearcats,500.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,spreads,Alabama Crimson Tide,-108.0,-16.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,spreads,Cincinnati Bearcats,-110.0,16.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,totals,Over,-112.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-17T18:19:17Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,totals,Under,-105.0,54.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T18:03:15Z,2026-12-18T16:02:25Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,spreads,Florida Atlantic Owls,-114.0,30.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T18:03:15Z,2026-12-18T16:02:25Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,spreads,UConn Huskies,-118.0,-30.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T18:03:15Z,2026-12-18T16:02:25Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,totals,Over,-114.0,56.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T18:03:15Z,2026-12-18T16:02:25Z,Florida Atlantic Owls,UConn Huskies,2226,41,fanduel,totals,Under,-114.0,56.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T18:03:15Z,2026-12-18T16:02:25Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,spreads,Florida Atlantic Owls,-115.0,30.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T18:03:15Z,2026-12-18T16:02:25Z,Florida Atlantic Owls,UConn Huskies,2226,41,bovada,spreads,UConn Huskies,-115.0,-30.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T18:03:15Z,2026-12-18T16:02:25Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,spreads,Florida Atlantic Owls,-118.0,30.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T18:03:15Z,2026-12-18T16:02:25Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,spreads,UConn Huskies,-113.0,-30.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T18:03:15Z,2026-12-18T16:02:25Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,totals,Over,-118.0,57.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T18:03:15Z,2026-12-18T16:02:25Z,Florida Atlantic Owls,UConn Huskies,2226,41,draftkings,totals,Under,-112.0,57.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T18:03:15Z,2026-12-18T16:02:25Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,spreads,Florida Atlantic Owls,-118.0,29.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T18:03:15Z,2026-12-18T16:02:25Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,spreads,UConn Huskies,-110.0,-29.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T18:03:15Z,2026-12-18T16:02:25Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,totals,Over,-118.0,56.5
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T18:03:15Z,2026-12-18T16:02:25Z,Florida Atlantic Owls,UConn Huskies,2226,41,betmgm,totals,Under,-112.0,56.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,h2h,Alabama Crimson Tide,-610.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,h2h,Cincinnati Bearcats,440.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,spreads,Alabama Crimson Tide,-120.0,-13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,spreads,Cincinnati Bearcats,100.0,13.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,totals,Over,-110.0,55.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,fanduel,totals,Under,-110.0,55.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,h2h,Alabama Crimson Tide,-560.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,h2h,Cincinnati Bearcats,421.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,spreads,Alabama Crimson Tide,-104.0,-14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,spreads,Cincinnati Bearcats,-108.0,14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,totals,Over,-114.0,55.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,lowvig,totals,Under,-103.0,55.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,h2h,Alabama Crimson Tide,-560.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,h2h,Cincinnati Bearcats,421.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,spreads,Alabama Crimson Tide,-108.0,-14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,spreads,Cincinnati Bearcats,-112.0,14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,totals,Over,-115.0,55.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betonlineag,totals,Under,-105.0,55.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,h2h,Alabama Crimson Tide,-625.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,h2h,Cincinnati Bearcats,420.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,spreads,Alabama Crimson Tide,-108.0,-14.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,spreads,Cincinnati Bearcats,-114.0,14.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,totals,Over,-120.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betrivers,totals,Under,-105.0,54.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,h2h,Alabama Crimson Tide,-560.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,h2h,Cincinnati Bearcats,430.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,spreads,Alabama Crimson Tide,-110.0,-14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,spreads,Cincinnati Bearcats,-110.0,14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,totals,Over,-115.0,55.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betus,totals,Under,-105.0,55.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,h2h,Alabama Crimson Tide,-575.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,h2h,Cincinnati Bearcats,425.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,spreads,Alabama Crimson Tide,-105.0,-14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,spreads,Cincinnati Bearcats,-115.0,14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,totals,Over,-102.0,55.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,draftkings,totals,Under,-118.0,55.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,h2h,Alabama Crimson Tide,-575.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,h2h,Cincinnati Bearcats,425.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,spreads,Alabama Crimson Tide,-110.0,-14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,spreads,Cincinnati Bearcats,-110.0,14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,totals,Over,-105.0,55.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,bovada,totals,Under,-115.0,55.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,h2h,Alabama Crimson Tide,-600.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,h2h,Cincinnati Bearcats,450.0,
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,spreads,Alabama Crimson Tide,-108.0,-14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,spreads,Cincinnati Bearcats,-110.0,14.0
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,totals,Over,-105.0,55.5
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T18:03:15Z,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,333,2132,betmgm,totals,Under,-112.0,55.5
