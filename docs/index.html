@@ -195,13 +195,13 @@
 
   <div id="tab-upcoming" class="tab-panel">
     <div class="filter-row">
-      <label>Team <select id="team-filter"><option value="">All Teams</option><option value="Central Michigan">Central Michigan</option><option value="Illinois">Illinois</option><option value="James Madison">James Madison</option><option value="Marshall">Marshall</option><option value="Minnesota">Minnesota</option><option value="North Carolina">North Carolina</option><option value="Northwestern">Northwestern</option><option value="Pittsburgh">Pittsburgh</option><option value="San Diego State">San Diego State</option><option value="Tulane">Tulane</option><option value="UCF">UCF</option><option value="UNLV">UNLV</option><option value="Virginia">Virginia</option><option value="Wyoming">Wyoming</option></select></label>
-      <label>Conference <select id="conf-filter"><option value="">All Conferences</option><option value="ACC">ACC</option><option value="American Athletic">American Athletic</option><option value="Big 12">Big 12</option><option value="Big Ten">Big Ten</option><option value="Mid-American">Mid-American</option><option value="Mountain West">Mountain West</option><option value="Pac-12">Pac-12</option><option value="Sun Belt">Sun Belt</option></select></label>
+      <label>Team <select id="team-filter"><option value="">All Teams</option><option value="Arizona">Arizona</option><option value="Army">Army</option><option value="Auburn">Auburn</option><option value="Central Michigan">Central Michigan</option><option value="Clemson">Clemson</option><option value="Duke">Duke</option><option value="East Carolina">East Carolina</option><option value="Houston">Houston</option><option value="Illinois">Illinois</option><option value="James Madison">James Madison</option><option value="Kentucky">Kentucky</option><option value="Louisville">Louisville</option><option value="Marshall">Marshall</option><option value="Minnesota">Minnesota</option><option value="North Carolina">North Carolina</option><option value="Northwestern">Northwestern</option><option value="Oklahoma State">Oklahoma State</option><option value="Oregon">Oregon</option><option value="Penn State">Penn State</option><option value="Pittsburgh">Pittsburgh</option><option value="San Diego State">San Diego State</option><option value="South Carolina">South Carolina</option><option value="Tulane">Tulane</option><option value="UCF">UCF</option><option value="UNLV">UNLV</option><option value="Virginia">Virginia</option><option value="Virginia Tech">Virginia Tech</option><option value="Wyoming">Wyoming</option></select></label>
+      <label>Conference <select id="conf-filter"><option value="">All Conferences</option><option value="ACC">ACC</option><option value="American Athletic">American Athletic</option><option value="Big 12">Big 12</option><option value="Big Ten">Big Ten</option><option value="Mid-American">Mid-American</option><option value="Mountain West">Mountain West</option><option value="Pac-12">Pac-12</option><option value="SEC">SEC</option><option value="Sun Belt">Sun Belt</option></select></label>
       <label class="checkbox-label"><input type="checkbox" id="top25-filter"> Top 25 Only</label>
       <span id="filter-count" class="filter-count"></span>
     </div>
     <p id="filter-empty" class="empty" style="display:none">No games match this filter.</p>
-    <div id="upcoming-list"><details class="week-group" open><summary><span class="week-title">2026 Bowls</span><span class="week-record">7 games</span></summary><div class="week-cards">
+    <div id="upcoming-list"><details class="week-group" open><summary><span class="week-title">2026 Bowls</span><span class="week-record">14 games</span></summary><div class="week-cards">
     <div class="card" data-teams="Tulane|Wyoming" data-confs="American Athletic|Mountain West" data-ranked="0">
       <div class="matchup">Wyoming @ Tulane</div>
       <div class="kickoff">Thu Dec 24, 2:30 PM EST</div>
@@ -291,6 +291,97 @@
       <div class="tldr">Minnesota (+3) is the lean since the model's projected UCF margin, 1.9 points, falls short of the market's 3-point line, but Minnesota's weak recent scoring margin keeps this a low-confidence, no-bet projection.</div>
       <ul class="bullets"><li>ELO treats this as a true coin flip (50% win probability for UCF), and the model's projected UCF margin of 1.9 points falls short of the market's 3-point line, creating the lean toward Minnesota.</li><li>Minnesota has faced tougher recent competition than UCF (average opponent rating +17.2 vs +8.4).</li><li>UCF holds the recent scoring-margin edge, an even mark over its last four games against Minnesota's -15.5.</li><li>Both teams are off a bye week with 29 days of rest, so neither side gets an edge there.</li><li>Cover probability comes in at 48.3%, below the 51.5% break-even at -106, so sizing recommends no bet on a low-confidence lean.</li></ul>
       <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">64%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">66%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">57%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">51%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">64%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="Virginia Tech|Army" data-confs="ACC|American Athletic" data-ranked="0">
+      <div class="matchup">Army @ Virginia Tech</div>
+      <div class="kickoff">Mon Dec 28, 2:00 PM EST</div>
+      <div class="prediction-line">Model: Virginia Tech by +4.0 (50% win prob) &middot; Market: Virginia Tech by 1.8</div>
+      <div class="pick-line">Moneyline pick: <strong>Army</strong> (50% win prob) <span class="tier tier-low">LOW Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>Virginia Tech -1.8 <span class="odds">(-110)</span></strong> <span class="tier tier-nobet-breakeven">NO BET</span></div>
+      
+      <div class="wager-line">No bet &middot; cover probability 50% doesn&rsquo;t clear the 52.4% break-even at this price</div>
+      <div class="tldr">Virginia Tech is projected to beat Army by 4 points against a market line of -1.75, but a 49.6% cover probability and low confidence make this a 'no bet' despite Virginia Tech's tougher strength of schedule.</div>
+      <ul class="bullets"><li>Pre-game ELO only gives Virginia Tech a 36% win probability, below the model's eventual 50/50 call.</li><li>Virginia Tech has faced tougher recent competition than Army, averaging a +9.5 opponent rating against Army's -6.8.</li><li>Army holds the recent scoring-margin edge, outscoring opponents by a net +3.5 over its last four games against Virginia Tech's -18.2.</li><li>Once schedule strength is factored in, Virginia Tech's adjusted-margin edge over Army narrows to just 1.2 points (-1.0 vs. -2.2).</li><li>Virginia Tech is coming off a bye, with 30 days of rest.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">38%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">51%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">64%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">51%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">48%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="Arizona|Duke" data-confs="Big 12|ACC" data-ranked="1">
+      <div class="matchup">Duke @ No. 14 Arizona</div>
+      <div class="kickoff">Mon Dec 28, 5:00 PM EST</div>
+      <div class="prediction-line">Model: Arizona by +5.3 (70% win prob) &middot; Market: Arizona by 5.8</div>
+      <div class="pick-line">Moneyline pick: <strong>Arizona</strong> (70% win prob) <span class="tier tier-medium">MEDIUM Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>Duke +5.8 <span class="odds">(-105)</span></strong> <span class="tier tier-nobet-breakeven">NO BET</span></div>
+      
+      <div class="wager-line">No bet &middot; cover probability 48% doesn&rsquo;t clear the 51.2% break-even at this price</div>
+      <div class="tldr">Duke is a low-confidence pick to cover Arizona's -5.75 line, but a 47.6% cover probability (below a coin flip) and a bare 0.5-point edge make this effectively a 'no bet.'</div>
+      <ul class="bullets"><li>Arizona is coming off a slightly longer bye than Duke, 29 days of rest against 30.</li><li>Arizona holds the recent scoring-margin edge over the last four games, at +7.0 against Duke's -1.8.</li><li>Duke has faced tougher recent competition than Arizona, averaging a +15.4 opponent rating against Arizona's +11.4.</li><li>Duke has covered the spread in 60% of its last five games.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">70%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">69%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">63%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">60%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">65%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="South Carolina|East Carolina" data-confs="SEC|American Athletic" data-ranked="0">
+      <div class="matchup">East Carolina @ South Carolina</div>
+      <div class="kickoff">Tue Dec 29, 2:00 PM EST</div>
+      <div class="prediction-line">Model: South Carolina by +7.9 (72% win prob) &middot; Market: South Carolina by 14.5</div>
+      <div class="pick-line">Moneyline pick: <strong>South Carolina</strong> (72% win prob) <span class="tier tier-medium">MEDIUM Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>East Carolina +14.5 <span class="odds">(-110)</span></strong> <span class="tier tier-medium">MEDIUM Confidence</span></div>
+      
+      <div class="wager-line">Recommended wager: <strong>$7.59</strong> (0.9% of $830.11 paper bankroll, 25% Kelly capped at 2%) &middot; cover probability 54%</div>
+      <div class="tldr">East Carolina is the pick to cover South Carolina's 14.5-point spread, with medium confidence and a 54.1% cover probability, since the model's 7.9-point projected margin for the Gamecocks is barely half of what the market is asking.</div>
+      <ul class="bullets"><li>Pre-game ELO still favors South Carolina, giving the Gamecocks a 54% win probability.</li><li>South Carolina has faced tougher recent competition than East Carolina, averaging a +20.1 opponent rating against East Carolina's -7.4.</li><li>Adjusted for schedule strength, South Carolina outrates East Carolina by 26.9 points of margin (+17.1 vs. -9.8) -- well short of the 14.5-point spread the model needs East Carolina to stay within.</li><li>East Carolina holds the recent scoring-margin edge over the last four games, at -4.5 against South Carolina's -13.0.</li><li>East Carolina is coming off a bye, with 31 days of rest.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">74%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">62%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">71%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">73%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">60%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="Clemson|Oklahoma State" data-confs="ACC|Big 12" data-ranked="0">
+      <div class="matchup">Oklahoma State @ Clemson</div>
+      <div class="kickoff">Tue Dec 29, 5:30 PM EST</div>
+      <div class="prediction-line">Model: Clemson by -5.0 (42% win prob) &middot; Market: Clemson by 2.5</div>
+      <div class="pick-line">Moneyline pick: <strong>Oklahoma State</strong> (58% win prob) <span class="tier tier-low">LOW Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>Oklahoma State +2.5 <span class="odds">(-106)</span></strong> <span class="tier tier-high">HIGH Confidence</span></div>
+      
+      <div class="wager-line">Recommended wager: <strong>$15.49</strong> (1.9% of $830.11 paper bankroll, 25% Kelly capped at 2%) &middot; cover probability 55%</div>
+      <div class="tldr">Oklahoma State is the high-confidence spread pick against Clemson's -2.5 line, projected to win outright by 5 points, backed by a 9.4-point opponent-adjusted margin edge and a near-max 1.9% recommended stake.</div>
+      <ul class="bullets"><li>Pre-game ELO gives Clemson only a 55% win probability, nowhere near the margin the market's -2.5 line implies.</li><li>Adjusted for schedule strength, Oklahoma State outrates Clemson by 9.4 points of margin (+17.2 vs. +7.8).</li><li>Oklahoma State also holds the recent scoring-margin edge over the last four games, at +4.5 against Clemson's +1.2.</li><li>Both teams enter off a bye week, each with 31 days of rest.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">38%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">52%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">36%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">34%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">51%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="Oregon|Houston" data-confs="Big Ten|Big 12" data-ranked="1">
+      <div class="matchup">No. 16 Houston @ No. 20 Oregon</div>
+      <div class="kickoff">Tue Dec 29, 9:00 PM EST</div>
+      <div class="prediction-line">Model: Oregon by +6.8 (72% win prob) &middot; Market: Oregon by 3.0</div>
+      <div class="pick-line">Moneyline pick: <strong>Oregon</strong> (72% win prob) <span class="tier tier-medium">MEDIUM Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>Oregon -3.0 <span class="odds">(-112)</span></strong> <span class="tier tier-nobet-breakeven">NO BET</span></div>
+      
+      <div class="wager-line">No bet &middot; cover probability 51% doesn&rsquo;t clear the 52.8% break-even at this price</div>
+      <div class="tldr">Oregon is picked to cover its -3 line against Houston, but a 51.2% cover probability keeps this below the betting threshold despite a 17.2-to-0.8 scoring-margin edge over the last four games.</div>
+      <ul class="bullets"><li>Pre-game ELO gives Oregon a 63% win probability, well clear of a one-score game.</li><li>Oregon holds a wide recent scoring-margin edge over its last four games, at +17.2 against Houston's +0.8.</li><li>Houston is coming off a bye, with 31 days of rest.</li><li>Houston has failed to cover the spread in any of its last five games.</li><li>Houston holds a narrow edge in recent yards per play, 6.8 to Oregon's 5.8.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">68%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">72%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">61%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">71%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">64%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="Auburn|Louisville" data-confs="SEC|ACC" data-ranked="1">
+      <div class="matchup">Louisville @ No. 23 Auburn</div>
+      <div class="kickoff">Wed Dec 30, 11:30 AM EST</div>
+      <div class="prediction-line">Model: Auburn by +2.3 (53% win prob) &middot; Market: Auburn by 7.5</div>
+      <div class="pick-line">Moneyline pick: <strong>Auburn</strong> (53% win prob) <span class="tier tier-low">LOW Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>Louisville +7.5 <span class="odds">(-110)</span></strong> <span class="tier tier-medium">MEDIUM Confidence</span></div>
+      
+      <div class="wager-line">Recommended wager: <strong>$1.29</strong> (0.2% of $830.11 paper bankroll, 25% Kelly capped at 2%) &middot; cover probability 53%</div>
+      <div class="tldr">Louisville is the pick to cover as a 7.5-point underdog to Auburn, with medium confidence and a 52.7% cover probability, since the model projects just a 2.3-point Auburn win -- a fraction of the market's number.</div>
+      <ul class="bullets"><li>Pre-game ELO actually favors Louisville, giving Auburn only a 39% win probability.</li><li>Auburn holds the recent scoring-margin edge over the last four games, at +21.0 against Louisville's +14.5.</li><li>Louisville has covered the spread in 60% of its last five games.</li><li>Both teams are coming off a bye: Louisville with 32 days of rest, Auburn with 31.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">49%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">50%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">55%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">53%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">51%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="Kentucky|Penn State" data-confs="SEC|Big Ten" data-ranked="0">
+      <div class="matchup">Penn State @ Kentucky</div>
+      <div class="kickoff">Wed Dec 30, 3:00 PM EST</div>
+      <div class="prediction-line">Model: Kentucky by +6.4 (51% win prob) &middot; Market: Kentucky by 3.0</div>
+      <div class="pick-line">Moneyline pick: <strong>Kentucky</strong> (51% win prob) <span class="tier tier-low">LOW Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>Kentucky -3.0 <span class="odds">(-115)</span></strong> <span class="tier tier-nobet-breakeven">NO BET</span></div>
+      
+      <div class="wager-line">No bet &middot; cover probability 51% doesn&rsquo;t clear the 53.5% break-even at this price</div>
+      <div class="tldr">Kentucky is favored to cover its -3 line against Penn State, but a 50.7% cover probability leaves this as a 'no bet' despite a 4.1-point opponent-adjusted margin edge.</div>
+      <ul class="bullets"><li>Pre-game ELO still favors Penn State, which carries a 77-point ELO advantage over Kentucky (1652 vs. 1575).</li><li>Kentucky has faced tougher recent competition than Penn State, averaging a +23.0 opponent rating against Penn State's +4.7.</li><li>Penn State holds the recent scoring-margin edge over the last four games, at +7.8 against Kentucky's -11.5.</li><li>Adjusted for schedule strength, Kentucky outrates Penn State by 4.1 points of margin (+17.9 vs. +13.8).</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">48%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">49%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">58%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">53%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">46%</span></div></details>
       
     </div></div></details></div>
   </div>
@@ -12319,7 +12410,7 @@
     win probability against any opponent -- that conversion, not the raw rating number, is what actually
     drives the model. Home teams get a flat +65 rating bonus before that calculation, an unvalidated
     placeholder rather than a measured home-field value, same caveat as the confidence tiers above.</p>
-    <p>Generated 2026-12-24 07:21 UTC.</p>
+    <p>Generated 2026-12-24 20:08 UTC.</p>
   </footer>
 </div>
 <script>
