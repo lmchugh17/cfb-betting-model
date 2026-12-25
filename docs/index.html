@@ -195,13 +195,13 @@
 
   <div id="tab-upcoming" class="tab-panel">
     <div class="filter-row">
-      <label>Team <select id="team-filter"><option value="">All Teams</option><option value="Arizona">Arizona</option><option value="Army">Army</option><option value="Auburn">Auburn</option><option value="Central Michigan">Central Michigan</option><option value="Clemson">Clemson</option><option value="Duke">Duke</option><option value="East Carolina">East Carolina</option><option value="Houston">Houston</option><option value="Illinois">Illinois</option><option value="James Madison">James Madison</option><option value="Kentucky">Kentucky</option><option value="Louisville">Louisville</option><option value="Marshall">Marshall</option><option value="Minnesota">Minnesota</option><option value="North Carolina">North Carolina</option><option value="Northwestern">Northwestern</option><option value="Oklahoma State">Oklahoma State</option><option value="Oregon">Oregon</option><option value="Penn State">Penn State</option><option value="Pittsburgh">Pittsburgh</option><option value="South Carolina">South Carolina</option><option value="UCF">UCF</option><option value="Virginia">Virginia</option><option value="Virginia Tech">Virginia Tech</option></select></label>
+      <label>Team <select id="team-filter"><option value="">All Teams</option><option value="Arizona">Arizona</option><option value="Army">Army</option><option value="Auburn">Auburn</option><option value="Central Michigan">Central Michigan</option><option value="Clemson">Clemson</option><option value="Duke">Duke</option><option value="East Carolina">East Carolina</option><option value="Florida">Florida</option><option value="Houston">Houston</option><option value="Illinois">Illinois</option><option value="James Madison">James Madison</option><option value="Kentucky">Kentucky</option><option value="Louisville">Louisville</option><option value="Marshall">Marshall</option><option value="Miami">Miami</option><option value="Minnesota">Minnesota</option><option value="Nebraska">Nebraska</option><option value="North Carolina">North Carolina</option><option value="Northwestern">Northwestern</option><option value="Oklahoma State">Oklahoma State</option><option value="Oregon">Oregon</option><option value="Penn State">Penn State</option><option value="Pittsburgh">Pittsburgh</option><option value="SMU">SMU</option><option value="South Carolina">South Carolina</option><option value="UCF">UCF</option><option value="UCLA">UCLA</option><option value="Utah">Utah</option><option value="Virginia">Virginia</option><option value="Virginia Tech">Virginia Tech</option></select></label>
       <label>Conference <select id="conf-filter"><option value="">All Conferences</option><option value="ACC">ACC</option><option value="American Athletic">American Athletic</option><option value="Big 12">Big 12</option><option value="Big Ten">Big Ten</option><option value="Mid-American">Mid-American</option><option value="SEC">SEC</option><option value="Sun Belt">Sun Belt</option></select></label>
       <label class="checkbox-label"><input type="checkbox" id="top25-filter"> Top 25 Only</label>
       <span id="filter-count" class="filter-count"></span>
     </div>
     <p id="filter-empty" class="empty" style="display:none">No games match this filter.</p>
-    <div id="upcoming-list"><details class="week-group" open><summary><span class="week-title">2026 Bowls</span><span class="week-record">12 games</span></summary><div class="week-cards">
+    <div id="upcoming-list"><details class="week-group" open><summary><span class="week-title">2026 Bowls</span><span class="week-record">14 games</span></summary><div class="week-cards">
     <div class="card" data-teams="Northwestern|Virginia" data-confs="Big Ten|ACC" data-ranked="0">
       <div class="matchup">Virginia @ Northwestern</div>
       <div class="kickoff">Sat Dec 26, 12:00 PM EST</div>
@@ -356,6 +356,45 @@
       <div class="tldr">Kentucky is favored to cover its -3 line against Penn State, but a 50.7% cover probability leaves this as a 'no bet' despite a 4.1-point opponent-adjusted margin edge.</div>
       <ul class="bullets"><li>Pre-game ELO still favors Penn State, which carries a 77-point ELO advantage over Kentucky (1652 vs. 1575).</li><li>Kentucky has faced tougher recent competition than Penn State, averaging a +23.0 opponent rating against Penn State's +4.7.</li><li>Penn State holds the recent scoring-margin edge over the last four games, at +7.8 against Kentucky's -11.5.</li><li>Adjusted for schedule strength, Kentucky outrates Penn State by 4.1 points of margin (+17.9 vs. +13.8).</li></ul>
       <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">48%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">49%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">58%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">53%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">46%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="Nebraska|Florida" data-confs="Big Ten|SEC" data-ranked="1">
+      <div class="matchup">No. 18 Florida @ Nebraska</div>
+      <div class="kickoff">Thu Dec 31, 12:00 PM EST</div>
+      <div class="prediction-line">Model: Nebraska by -1.0 (53% win prob) &middot; Market: Florida by 3.0</div>
+      <div class="pick-line">Moneyline pick: <strong>Nebraska</strong> (53% win prob) <span class="tier tier-low">LOW Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>Nebraska +3.0 <span class="odds">(-116)</span></strong> <span class="tier tier-nobet-breakeven">NO BET</span></div>
+      
+      <div class="wager-line">No bet &middot; cover probability 49% doesn&rsquo;t clear the 53.7% break-even at this price</div>
+      <div class="tldr">Model takes Nebraska against Florida's 3-point favorite line on a 25-point ELO edge, but at 49.3% cover probability and low confidence, the pick is a no-bet.</div>
+      <ul class="bullets"><li>Nebraska carries a 25-point ELO edge over Florida (1626 vs. 1601), which puts it at 54% pre-game win probability as the model's spread pick.</li><li>Over the last four games, Nebraska's scoring margin is +3.5 points per game versus Florida's -0.2.</li><li>Both teams are off byes with identical rest, 34 days off each, so rest isn't a differentiator here.</li><li>The model's edge against the market line is only +2.0 points, and cover probability comes in at 49.3%, below the 53.7% break-even at -116 -- a no-bet, with the low confidence tier reflecting how thin the edge is.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">53%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">54%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">45%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">51%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">51%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="UCLA|SMU" data-confs="Big Ten|ACC" data-ranked="1">
+      <div class="matchup">SMU @ No. 15 UCLA</div>
+      <div class="kickoff">Thu Dec 31, 2:00 PM EST</div>
+      <div class="prediction-line">Model: UCLA by -0.4 (58% win prob) &middot; Market: UCLA by 4.5</div>
+      <div class="pick-line">Moneyline pick: <strong>UCLA</strong> (58% win prob) <span class="tier tier-low">LOW Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>SMU +4.5 <span class="odds">(-106)</span></strong> <span class="tier tier-medium">MEDIUM Confidence</span></div>
+      
+      <div class="wager-line">Recommended wager: <strong>$3.74</strong> (0.5% of $830.11 paper bankroll, 25% Kelly capped at 2%) &middot; cover probability 52%</div>
+      <div class="tldr">Model takes SMU +4.5 against UCLA, seeing the line as inflated since UCLA projects as only a 50% win-probability team; 52.3% cover probability clears break-even for a modest 0.5%-of-bankroll stake at medium confidence.</div>
+      <ul class="bullets"><li>UCLA projects as only a 50% win-probability team by pre-game ELO, despite being favored by 4.5 points in the market.</li><li>Adjusted for schedule strength, UCLA still rates ahead of SMU by 11.2 points of opponent-adjusted margin (+18.0 vs. +6.8), but that's well short of the market's 4.5-point line.</li><li>UCLA's last-four scoring margin, at -9.8 per game, is better than SMU's -10.2, though neither team is scoring well right now.</li><li>SMU has covered the spread in just 1 of its last 5 games (20%), a mark that cuts against backing it now.</li><li>SMU is on a 33-day bye, and the model's edge against the market line (-4.9 points) still clears to a 52.3% cover probability -- enough for a modest 0.5%-of-bankroll stake at medium confidence.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">61%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">55%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">52%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">46%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">57%</span></div></details>
+      
+    </div></div></details><details class="week-group"><summary><span class="week-title">2026 College Football Playoff</span><span class="week-record">1 game</span></summary><div class="week-cards">
+    <div class="card" data-teams="Utah|Miami" data-confs="Big 12|ACC" data-ranked="1">
+      <div class="matchup">No. 6 Miami @ No. 2 Utah</div>
+      <div class="kickoff">Wed Dec 30, 7:30 PM EST</div>
+      <div class="prediction-line">Model: Utah by +2.4 (60% win prob) &middot; Market: Miami by 1.0</div>
+      <div class="pick-line">Moneyline pick: <strong>Utah</strong> (60% win prob) <span class="tier tier-low">LOW Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>Utah +1.0 <span class="odds">(-110)</span></strong> <span class="tier tier-nobet-breakeven">NO BET</span></div>
+      
+      <div class="wager-line">No bet &middot; cover probability 51% doesn&rsquo;t clear the 52.4% break-even at this price</div>
+      <div class="tldr">Model takes Utah against Miami's 1-point favorite line on a 19-point ELO edge, but at 50.8% cover probability the pick is a no-bet.</div>
+      <ul class="bullets"><li>Utah carries a 19-point ELO edge over Miami (1838 vs. 1819), putting it at 53% pre-game win probability.</li><li>Utah has outscored opponents by 11.8 points a game over its last four, versus Miami's 10.2.</li><li>Miami has covered the spread in just 1 of its last 5 games (20%).</li><li>Utah is coming off a 26-day bye, the longer rest edge in this spot.</li><li>The model's edge against the market (+3.4 points) doesn't clear the bar: cover probability lands at 50.8%, below the 52.4% break-even at -110, so this is a no-bet despite the medium confidence tier.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">57%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">60%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">53%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">60%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">53%</span></div></details>
       
     </div></div></details></div>
   </div>
@@ -12410,7 +12449,7 @@
     win probability against any opponent -- that conversion, not the raw rating number, is what actually
     drives the model. Home teams get a flat +65 rating bonus before that calculation, an unvalidated
     placeholder rather than a measured home-field value, same caveat as the confidence tiers above.</p>
-    <p>Generated 2026-12-25 07:37 UTC.</p>
+    <p>Generated 2026-12-25 20:07 UTC.</p>
   </footer>
 </div>
 <script>
