@@ -195,13 +195,13 @@
 
   <div id="tab-upcoming" class="tab-panel">
     <div class="filter-row">
-      <label>Team <select id="team-filter"><option value="">All Teams</option><option value="Arizona">Arizona</option><option value="Army">Army</option><option value="Auburn">Auburn</option><option value="Central Michigan">Central Michigan</option><option value="Clemson">Clemson</option><option value="Duke">Duke</option><option value="East Carolina">East Carolina</option><option value="Florida">Florida</option><option value="Houston">Houston</option><option value="Illinois">Illinois</option><option value="James Madison">James Madison</option><option value="Kentucky">Kentucky</option><option value="Louisville">Louisville</option><option value="Marshall">Marshall</option><option value="Miami">Miami</option><option value="Minnesota">Minnesota</option><option value="Nebraska">Nebraska</option><option value="North Carolina">North Carolina</option><option value="Northwestern">Northwestern</option><option value="Oklahoma State">Oklahoma State</option><option value="Oregon">Oregon</option><option value="Penn State">Penn State</option><option value="Pittsburgh">Pittsburgh</option><option value="SMU">SMU</option><option value="South Carolina">South Carolina</option><option value="UCF">UCF</option><option value="UCLA">UCLA</option><option value="Utah">Utah</option><option value="Virginia">Virginia</option><option value="Virginia Tech">Virginia Tech</option></select></label>
-      <label>Conference <select id="conf-filter"><option value="">All Conferences</option><option value="ACC">ACC</option><option value="American Athletic">American Athletic</option><option value="Big 12">Big 12</option><option value="Big Ten">Big Ten</option><option value="Mid-American">Mid-American</option><option value="SEC">SEC</option><option value="Sun Belt">Sun Belt</option></select></label>
+      <label>Team <select id="team-filter"><option value="">All Teams</option><option value="Arizona">Arizona</option><option value="Army">Army</option><option value="Auburn">Auburn</option><option value="Baylor">Baylor</option><option value="Central Michigan">Central Michigan</option><option value="Clemson">Clemson</option><option value="Duke">Duke</option><option value="East Carolina">East Carolina</option><option value="Florida">Florida</option><option value="Houston">Houston</option><option value="Illinois">Illinois</option><option value="Iowa">Iowa</option><option value="James Madison">James Madison</option><option value="Kentucky">Kentucky</option><option value="Louisville">Louisville</option><option value="Marshall">Marshall</option><option value="Miami">Miami</option><option value="Minnesota">Minnesota</option><option value="Missouri">Missouri</option><option value="Nebraska">Nebraska</option><option value="North Carolina">North Carolina</option><option value="Northwestern">Northwestern</option><option value="Notre Dame">Notre Dame</option><option value="Oklahoma State">Oklahoma State</option><option value="Ole Miss">Ole Miss</option><option value="Oregon">Oregon</option><option value="Penn State">Penn State</option><option value="Pittsburgh">Pittsburgh</option><option value="SMU">SMU</option><option value="South Carolina">South Carolina</option><option value="UCF">UCF</option><option value="UCLA">UCLA</option><option value="USC">USC</option><option value="Utah">Utah</option><option value="Virginia">Virginia</option><option value="Virginia Tech">Virginia Tech</option></select></label>
+      <label>Conference <select id="conf-filter"><option value="">All Conferences</option><option value="ACC">ACC</option><option value="American Athletic">American Athletic</option><option value="Big 12">Big 12</option><option value="Big Ten">Big Ten</option><option value="FBS Independents">FBS Independents</option><option value="Mid-American">Mid-American</option><option value="SEC">SEC</option><option value="Sun Belt">Sun Belt</option></select></label>
       <label class="checkbox-label"><input type="checkbox" id="top25-filter"> Top 25 Only</label>
       <span id="filter-count" class="filter-count"></span>
     </div>
     <p id="filter-empty" class="empty" style="display:none">No games match this filter.</p>
-    <div id="upcoming-list"><details class="week-group" open><summary><span class="week-title">2026 Bowls</span><span class="week-record">14 games</span></summary><div class="week-cards">
+    <div id="upcoming-list"><details class="week-group" open><summary><span class="week-title">2026 Bowls</span><span class="week-record">16 games</span></summary><div class="week-cards">
     <div class="card" data-teams="Northwestern|Virginia" data-confs="Big Ten|ACC" data-ranked="0">
       <div class="matchup">Virginia @ Northwestern</div>
       <div class="kickoff">Sat Dec 26, 12:00 PM EST</div>
@@ -383,7 +383,33 @@
       <ul class="bullets"><li>UCLA projects as only a 50% win-probability team by pre-game ELO, despite being favored by 4.5 points in the market.</li><li>Adjusted for schedule strength, UCLA still rates ahead of SMU by 11.2 points of opponent-adjusted margin (+18.0 vs. +6.8), but that's well short of the market's 4.5-point line.</li><li>UCLA's last-four scoring margin, at -9.8 per game, is better than SMU's -10.2, though neither team is scoring well right now.</li><li>SMU has covered the spread in just 1 of its last 5 games (20%), a mark that cuts against backing it now.</li><li>SMU is on a 33-day bye, and the model's edge against the market line (-4.9 points) still clears to a 52.3% cover probability -- enough for a modest 0.5%-of-bankroll stake at medium confidence.</li></ul>
       <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">61%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">55%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">52%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">46%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">57%</span></div></details>
       
-    </div></div></details><details class="week-group"><summary><span class="week-title">2026 College Football Playoff</span><span class="week-record">1 game</span></summary><div class="week-cards">
+    </div>
+    <div class="card" data-teams="Ole Miss|USC" data-confs="SEC|Big Ten" data-ranked="1">
+      <div class="matchup">No. 12 USC @ No. 24 Ole Miss</div>
+      <div class="kickoff">Thu Dec 31, 3:45 PM EST</div>
+      <div class="prediction-line">Model: Ole Miss by +1.8 (55% win prob) &middot; Market: USC by 1.2</div>
+      <div class="pick-line">Moneyline pick: <strong>Ole Miss</strong> (55% win prob) <span class="tier tier-low">LOW Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>Ole Miss +1.2 <span class="odds">(-110)</span></strong> <span class="tier tier-nobet-breakeven">NO BET</span></div>
+      
+      <div class="wager-line">No bet &middot; cover probability 50% doesn&rsquo;t clear the 52.4% break-even at this price</div>
+      <div class="tldr">Ole Miss is a medium-confidence pick worth a 3-point model edge, grounded mainly in its opponent-adjusted margin advantage over USC, though cover probability sits at just 50.4%.</div>
+      <ul class="bullets"><li>Pre-game ELO actually favors USC, giving Ole Miss only a 47% win probability -- a data point working against this pick.</li><li>USC has the edge in recent scoring margin over the last four games, 6.0 to 11.8.</li><li>Once schedule strength is factored in, Ole Miss grades out ahead of USC, outrating USC by 5.9 points of opponent-adjusted margin (+25.7 vs +19.8) -- the main data point behind the pick.</li><li>Both teams are off a bye week -- USC 33 days, Ole Miss 34 days -- which doesn't tip the pick either way.</li><li>Cover probability is 50.4%, below the 52.4% break-even at -110, so despite the medium-confidence lean toward Ole Miss, the model's sizing logic marks this a no-bet.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">46%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">55%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">60%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">56%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">52%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="Missouri|Baylor" data-confs="SEC|Big 12" data-ranked="0">
+      <div class="matchup">Baylor @ Missouri</div>
+      <div class="kickoff">Thu Dec 31, 7:30 PM EST</div>
+      <div class="prediction-line">Model: Missouri by +5.7 (69% win prob) &middot; Market: Missouri by 3.0</div>
+      <div class="pick-line">Moneyline pick: <strong>Missouri</strong> (69% win prob) <span class="tier tier-medium">MEDIUM Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>Missouri -3.0 <span class="odds">(-110)</span></strong> <span class="tier tier-nobet-breakeven">NO BET</span></div>
+      
+      <div class="wager-line">No bet &middot; cover probability 50% doesn&rsquo;t clear the 52.4% break-even at this price</div>
+      <div class="tldr">Missouri -3 is a low-confidence pick worth a 2.7-point model edge, built mainly on facing tougher recent competition and a 36-point ELO advantage over Baylor, with cover probability barely above a coin flip at 50.0%.</div>
+      <ul class="bullets"><li>Pre-game ELO gives Missouri a 55% win probability, backed by a 36-point ELO advantage over Baylor (1650 vs 1614).</li><li>Missouri has faced tougher recent competition than Baylor, with an average opponent rating of +28.7 versus +17.6.</li><li>Baylor has the edge in recent scoring margin over the last four games, -7.5 vs -5.8, a data point cutting against the Missouri side.</li><li>Baylor enters off a 33-day bye, which isn't enough on its own to offset Missouri's other edges here.</li><li>Cover probability is 50.0%, below the 52.4% break-even at -110, so at low confidence the model's sizing logic calls this a no-bet.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">69%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">61%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">68%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">66%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">61%</span></div></details>
+      
+    </div></div></details><details class="week-group"><summary><span class="week-title">2026 College Football Playoff</span><span class="week-record">2 games</span></summary><div class="week-cards">
     <div class="card" data-teams="Utah|Miami" data-confs="Big 12|ACC" data-ranked="1">
       <div class="matchup">No. 6 Miami @ No. 2 Utah</div>
       <div class="kickoff">Wed Dec 30, 7:30 PM EST</div>
@@ -395,6 +421,19 @@
       <div class="tldr">Model takes Utah against Miami's 1-point favorite line on a 19-point ELO edge, but at 50.8% cover probability the pick is a no-bet.</div>
       <ul class="bullets"><li>Utah carries a 19-point ELO edge over Miami (1838 vs. 1819), putting it at 53% pre-game win probability.</li><li>Utah has outscored opponents by 11.8 points a game over its last four, versus Miami's 10.2.</li><li>Miami has covered the spread in just 1 of its last 5 games (20%).</li><li>Utah is coming off a 26-day bye, the longer rest edge in this spot.</li><li>The model's edge against the market (+3.4 points) doesn't clear the bar: cover probability lands at 50.8%, below the 52.4% break-even at -110, so this is a no-bet despite the medium confidence tier.</li></ul>
       <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">57%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">60%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">53%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">60%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">53%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="Notre Dame|Iowa" data-confs="FBS Independents|Big Ten" data-ranked="1">
+      <div class="matchup">No. 11 Iowa @ No. 3 Notre Dame</div>
+      <div class="kickoff">Fri Jan 1, 12:00 PM EST</div>
+      <div class="prediction-line">Model: Notre Dame by +7.2 (67% win prob) &middot; Market: Notre Dame by 10.0</div>
+      <div class="pick-line">Moneyline pick: <strong>Notre Dame</strong> (67% win prob) <span class="tier tier-medium">MEDIUM Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>Iowa +10.0 <span class="odds">(-111)</span></strong> <span class="tier tier-nobet-breakeven">NO BET</span></div>
+      
+      <div class="wager-line">No bet &middot; cover probability 50% doesn&rsquo;t clear the 52.6% break-even at this price</div>
+      <div class="tldr">Iowa +10 is a low-confidence lean worth a 2.8-point model edge, built mainly on Iowa facing tougher recent competition than Notre Dame, but at 50.2% cover probability the model's sizing logic calls it a no-bet.</div>
+      <ul class="bullets"><li>Pre-game ELO gives Notre Dame a 57% win probability, in line with the model's 7.2-point margin projection for Notre Dame -- well short of the 10-point market line, which is what creates the Iowa side of the bet.</li><li>Iowa has covered the spread in each of its last 5 games, though a 5-game sample carries limited weight at this confidence tier.</li><li>Iowa has faced tougher recent competition than Notre Dame, with an average opponent rating of +16.2 versus +7.3.</li><li>Working against the Iowa side: Notre Dame holds the better recent scoring margin, 24.2 to 15.8 over the last four games, and returns from a 34-day bye.</li><li>Cover probability is 50.2%, below the 52.6% break-even at -111, so despite the lean toward Iowa the model marks this a no-bet.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">70%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">63%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">59%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">60%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">62%</span></div></details>
       
     </div></div></details></div>
   </div>
@@ -12449,7 +12488,7 @@
     win probability against any opponent -- that conversion, not the raw rating number, is what actually
     drives the model. Home teams get a flat +65 rating bonus before that calculation, an unvalidated
     placeholder rather than a measured home-field value, same caveat as the confidence tiers above.</p>
-    <p>Generated 2026-12-25 20:07 UTC.</p>
+    <p>Generated 2026-12-26 18:07 UTC.</p>
   </footer>
 </div>
 <script>
