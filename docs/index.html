@@ -195,13 +195,13 @@
 
   <div id="tab-upcoming" class="tab-panel">
     <div class="filter-row">
-      <label>Team <select id="team-filter"><option value="">All Teams</option><option value="Arizona">Arizona</option><option value="Army">Army</option><option value="Auburn">Auburn</option><option value="Baylor">Baylor</option><option value="Clemson">Clemson</option><option value="Duke">Duke</option><option value="East Carolina">East Carolina</option><option value="Florida">Florida</option><option value="Houston">Houston</option><option value="Iowa">Iowa</option><option value="Kentucky">Kentucky</option><option value="Louisville">Louisville</option><option value="Miami">Miami</option><option value="Missouri">Missouri</option><option value="Nebraska">Nebraska</option><option value="Notre Dame">Notre Dame</option><option value="Oklahoma State">Oklahoma State</option><option value="Ole Miss">Ole Miss</option><option value="Oregon">Oregon</option><option value="Penn State">Penn State</option><option value="SMU">SMU</option><option value="South Carolina">South Carolina</option><option value="UCLA">UCLA</option><option value="USC">USC</option><option value="Utah">Utah</option><option value="Virginia Tech">Virginia Tech</option></select></label>
+      <label>Team <select id="team-filter"><option value="">All Teams</option><option value="Arizona">Arizona</option><option value="Army">Army</option><option value="Auburn">Auburn</option><option value="BYU">BYU</option><option value="Baylor">Baylor</option><option value="Clemson">Clemson</option><option value="Duke">Duke</option><option value="East Carolina">East Carolina</option><option value="Florida">Florida</option><option value="Georgia">Georgia</option><option value="Houston">Houston</option><option value="Iowa">Iowa</option><option value="Kentucky">Kentucky</option><option value="Louisville">Louisville</option><option value="Miami">Miami</option><option value="Missouri">Missouri</option><option value="Nebraska">Nebraska</option><option value="Notre Dame">Notre Dame</option><option value="Oklahoma">Oklahoma</option><option value="Oklahoma State">Oklahoma State</option><option value="Ole Miss">Ole Miss</option><option value="Oregon">Oregon</option><option value="Penn State">Penn State</option><option value="SMU">SMU</option><option value="South Carolina">South Carolina</option><option value="Texas">Texas</option><option value="UCLA">UCLA</option><option value="USC">USC</option><option value="Utah">Utah</option><option value="Virginia Tech">Virginia Tech</option><option value="Wake Forest">Wake Forest</option><option value="Wisconsin">Wisconsin</option></select></label>
       <label>Conference <select id="conf-filter"><option value="">All Conferences</option><option value="ACC">ACC</option><option value="American Athletic">American Athletic</option><option value="Big 12">Big 12</option><option value="Big Ten">Big Ten</option><option value="FBS Independents">FBS Independents</option><option value="SEC">SEC</option></select></label>
       <label class="checkbox-label"><input type="checkbox" id="top25-filter"> Top 25 Only</label>
       <span id="filter-count" class="filter-count"></span>
     </div>
     <p id="filter-empty" class="empty" style="display:none">No games match this filter.</p>
-    <div id="upcoming-list"><details class="week-group" open><summary><span class="week-title">2026 Bowls</span><span class="week-record">11 games</span></summary><div class="week-cards">
+    <div id="upcoming-list"><details class="week-group" open><summary><span class="week-title">2026 Bowls</span><span class="week-record">12 games</span></summary><div class="week-cards">
     <div class="card" data-teams="Virginia Tech|Army" data-confs="ACC|American Athletic" data-ranked="0">
       <div class="matchup">Army @ Virginia Tech</div>
       <div class="kickoff">Mon Dec 28, 2:00 PM EST</div>
@@ -344,7 +344,20 @@
       <ul class="bullets"><li>Pre-game ELO gives Missouri a 55% win probability, backed by a 36-point ELO advantage over Baylor (1650 vs 1614).</li><li>Missouri has faced tougher recent competition than Baylor, with an average opponent rating of +28.7 versus +17.6.</li><li>Baylor has the edge in recent scoring margin over the last four games, -7.5 vs -5.8, a data point cutting against the Missouri side.</li><li>Baylor enters off a 33-day bye, which isn't enough on its own to offset Missouri's other edges here.</li><li>Cover probability is 50.0%, below the 52.4% break-even at -110, so at low confidence the model's sizing logic calls this a no-bet.</li></ul>
       <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">69%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">61%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">68%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">66%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">61%</span></div></details>
       
-    </div></div></details><details class="week-group"><summary><span class="week-title">2026 College Football Playoff</span><span class="week-record">2 games</span></summary><div class="week-cards">
+    </div>
+    <div class="card" data-teams="Wisconsin|Oklahoma" data-confs="Big Ten|SEC" data-ranked="1">
+      <div class="matchup">No. 17 Oklahoma @ Wisconsin</div>
+      <div class="kickoff">Sat Jan 2, 12:00 PM EST</div>
+      <div class="prediction-line">Model: Wisconsin by -2.1 (48% win prob) &middot; Market: Oklahoma by 3.0</div>
+      <div class="pick-line">Moneyline pick: <strong>Oklahoma</strong> (52% win prob) <span class="tier tier-low">LOW Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>Wisconsin +3.0 <span class="odds">(-116)</span></strong> <span class="tier tier-nobet-breakeven">NO BET</span></div>
+      
+      <div class="wager-line">No bet &middot; cover probability 48% doesn&rsquo;t clear the 53.7% break-even at this price</div>
+      <div class="tldr">Wisconsin gets only a thin lean to cover as 3-point home underdogs, a 0.9-point model edge, and at a 48% cover probability — below the -116 break-even — the sizing model calls this no bet.</div>
+      <ul class="bullets"><li>Pre-game ELO gives Wisconsin a 44% win probability.</li><li>Oklahoma has faced tougher competition this season, with an average opponent rating of +21.4 against Wisconsin's +2.4.</li><li>Both teams enter off a bye week, each with 35 days of rest.</li><li>Wisconsin has outscored opponents by 18.2 points per game over its last 4, against 11.8 for Oklahoma.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">44%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">49%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">49%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">48%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">49%</span></div></details>
+      
+    </div></div></details><details class="week-group"><summary><span class="week-title">2026 College Football Playoff</span><span class="week-record">4 games</span></summary><div class="week-cards">
     <div class="card" data-teams="Utah|Miami" data-confs="Big 12|ACC" data-ranked="1">
       <div class="matchup">No. 6 Miami @ No. 2 Utah</div>
       <div class="kickoff">Wed Dec 30, 7:30 PM EST</div>
@@ -369,6 +382,32 @@
       <div class="tldr">Iowa +10 is a low-confidence lean worth a 2.8-point model edge, built mainly on Iowa facing tougher recent competition than Notre Dame, but at 50.2% cover probability the model's sizing logic calls it a no-bet.</div>
       <ul class="bullets"><li>Pre-game ELO gives Notre Dame a 57% win probability, in line with the model's 7.2-point margin projection for Notre Dame -- well short of the 10-point market line, which is what creates the Iowa side of the bet.</li><li>Iowa has covered the spread in each of its last 5 games, though a 5-game sample carries limited weight at this confidence tier.</li><li>Iowa has faced tougher recent competition than Notre Dame, with an average opponent rating of +16.2 versus +7.3.</li><li>Working against the Iowa side: Notre Dame holds the better recent scoring margin, 24.2 to 15.8 over the last four games, and returns from a 34-day bye.</li><li>Cover probability is 50.2%, below the 52.6% break-even at -111, so despite the lean toward Iowa the model marks this a no-bet.</li></ul>
       <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">70%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">63%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">59%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">60%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">62%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="Georgia|BYU" data-confs="SEC|Big 12" data-ranked="1">
+      <div class="matchup">No. 10 BYU @ No. 1 Georgia</div>
+      <div class="kickoff">Fri Jan 1, 4:00 PM EST</div>
+      <div class="prediction-line">Model: Georgia by +16.4 (79% win prob) &middot; Market: Georgia by 17.2</div>
+      <div class="pick-line">Moneyline pick: <strong>Georgia</strong> (79% win prob) <span class="tier tier-high">HIGH Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>BYU +17.2 <span class="odds">(-110)</span></strong> <span class="tier tier-nobet-breakeven">NO BET</span></div>
+      
+      <div class="wager-line">No bet &middot; cover probability 48% doesn&rsquo;t clear the 52.4% break-even at this price</div>
+      <div class="tldr">BYU gets only a marginal lean against the spread, a 0.9-point model edge, and at a 48% cover probability — below the -110 break-even — the sizing model calls this no bet.</div>
+      <ul class="bullets"><li>Pre-game ELO gives Georgia a 68% win probability.</li><li>Once schedule strength is factored in, Georgia outrates BYU by 21.5 points of opponent-adjusted margin (+42.7 vs. +21.2).</li><li>Georgia has outscored opponents by 33.8 points per game over its last 4, against 16.2 for BYU.</li><li>Georgia enters off a bye week, with 27 days of rest.</li><li>BYU has covered the spread in 3 of its last 5 games.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">81%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">76%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">70%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">77%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">69%</span></div></details>
+      
+    </div>
+    <div class="card" data-teams="Wake Forest|Texas" data-confs="ACC|SEC" data-ranked="1">
+      <div class="matchup">No. 5 Texas @ No. 4 Wake Forest</div>
+      <div class="kickoff">Fri Jan 1, 8:00 PM EST</div>
+      <div class="prediction-line">Model: Wake Forest by +1.5 (58% win prob) &middot; Market: Texas by 3.0</div>
+      <div class="pick-line">Moneyline pick: <strong>Wake Forest</strong> (58% win prob) <span class="tier tier-low">LOW Confidence</span></div>
+      <div class="pick-line">Spread pick: <strong>Wake Forest +3.0 <span class="odds">(-104)</span></strong> <span class="tier tier-medium">MEDIUM Confidence</span></div>
+      
+      <div class="wager-line">Recommended wager: <strong>$4.08</strong> (0.5% of $843.34 paper bankroll, 25% Kelly capped at 2%) &middot; cover probability 52%</div>
+      <div class="tldr">Wake Forest covers as 3-point home underdogs on a 4.5-point model edge, with Texas facing tougher competition this season the headline factor — a medium-confidence pick at a 51.9% cover probability, barely above the -104 break-even.</div>
+      <ul class="bullets"><li>Pre-game ELO gives Wake Forest a 53% win probability.</li><li>Wake Forest has outscored opponents by 22.5 points per game over its last 4, against 15.2 for Texas.</li><li>Texas has faced tougher competition this season, with an average opponent rating of +21.0 against Wake Forest's +10.9.</li><li>Texas has covered the spread in 4 of its last 5 games, a note of caution against fading them here.</li><li>Wake Forest enters off a bye week, with 28 days of rest.</li></ul>
+      <details class="model-breakdown"><summary>Per-model breakdown (home win probability)</summary><div class="model-row"><span class="model-name">Logistic Regression</span><span class="model-prob">56%</span></div><div class="model-row"><span class="model-name">Random Forest</span><span class="model-prob">59%</span></div><div class="model-row"><span class="model-name">XGBoost</span><span class="model-prob">50%</span></div><div class="model-row"><span class="model-name">LightGBM</span><span class="model-prob">53%</span></div><div class="model-row"><span class="model-name">Extra Trees</span><span class="model-prob">56%</span></div></details>
       
     </div></div></details></div>
   </div>
@@ -12488,7 +12527,7 @@
     win probability against any opponent -- that conversion, not the raw rating number, is what actually
     drives the model. Home teams get a flat +65 rating bonus before that calculation, an unvalidated
     placeholder rather than a measured home-field value, same caveat as the confidence tiers above.</p>
-    <p>Generated 2026-12-27 07:04 UTC.</p>
+    <p>Generated 2026-12-27 20:07 UTC.</p>
   </footer>
 </div>
 <script>
